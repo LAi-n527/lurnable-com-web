@@ -6,7 +6,7 @@ const NAV = [
   { href: "/advisory", label: "Advisory" },
   { href: "/technology", label: "Technology" },
   { href: "/about", label: "About" },
-  { href: "/schools", label: "For Schools" },
+  { href: "/schools-colleges", label: "For Schools" },
 ];
 
 export const CONSULT = "/contact";
