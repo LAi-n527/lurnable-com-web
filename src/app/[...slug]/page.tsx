@@ -5,9 +5,10 @@ import { RenderPage } from "@/components/Render";
 import { PAGES } from "@/content/pages";
 import { WHO_PAGES } from "@/content/pages-who";
 import { PROOF_PAGES } from "@/content/pages-proof";
+import { INSTITUTIONAL_PAGES } from "@/content/pages-institutional";
 import type { Page } from "@/content/types";
 
-const ALL: Page[] = [...PAGES, ...WHO_PAGES, ...PROOF_PAGES];
+const ALL: Page[] = [...PAGES, ...WHO_PAGES, ...INSTITUTIONAL_PAGES, ...PROOF_PAGES];
 const find = (slug: string[]) => ALL.find((p) => p.path === slug.join("/"));
 
 export const dynamicParams = false;

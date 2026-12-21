@@ -128,9 +128,9 @@ function BlockView({ b }: { b: Block }) {
             <Head eyebrow={b.eyebrow} title={b.title} lede={b.text} dark />
             {b.chips && <div className="btns" style={{ gap: 8 }}>{b.chips.map((c) => <Chip key={c} tone="dark">{c}</Chip>)}</div>}
             {b.items && (
-              <div className="grid" style={{ ["--min" as string]: "260px" }}>
+              <div className="grid" style={{ ["--min" as string]: b.items.length === 5 ? "190px" : "260px" }}>
                 {b.items.map((it) => (
-                  <div key={it.title} className="stat"><b style={{ fontSize: 18, fontFamily: "var(--font-body)", color: "#fff" }}>{t(it.title)}</b>{it.text && <span>{t(it.text)}</span>}{it.chip && <span className="chip lime" style={{ marginTop: 4 }}>{t(it.chip)}</span>}</div>
+                  <div key={it.title} className="stat"><b style={{ fontSize: 18, fontFamily: "var(--font-body)", color: "#fff" }}>{t(it.title)}</b>{it.text && <span>{d(it.text)}</span>}{it.chip && <span className="chip lime" style={{ marginTop: 4 }}>{t(it.chip)}</span>}</div>
                 ))}
               </div>
             )}
@@ -325,6 +325,43 @@ function BlockView({ b }: { b: Block }) {
               );
             })}
           </div>
+        </Section>
+      );
+    case "sides": {
+      const half = Math.ceil(b.items.length / 2);
+      const node = (it: Item, i: number) => {
+        const tone = it.tone ?? TONES[i % 4];
+        return (
+          <li key={it.title} className="side-node">
+            <IconBadge name={it.icon ?? "check"} tone={tone} />
+            <div><h3>{t(it.title)}</h3>{it.text && <p>{d(it.text)}</p>}</div>
+          </li>
+        );
+      };
+      return (
+        <Section tint={b.tint}>
+          <Head eyebrow={b.eyebrow} title={b.title} lede={b.intro} />
+          <div className="sides">
+            <ul className="side-col left">{b.items.slice(0, half).map((it, i) => node(it, i))}</ul>
+            <div className="side-centre" aria-hidden="false"><b>{t(b.centre)}</b>{b.centreSub && <span>{t(b.centreSub)}</span>}</div>
+            <ul className="side-col right">{b.items.slice(half).map((it, i) => node(it, i + half))}</ul>
+          </div>
+        </Section>
+      );
+    }
+    case "process":
+      return (
+        <Section tint={b.tint}>
+          <Head eyebrow={b.eyebrow} title={b.title} lede={b.intro} />
+          <ol className="process">
+            {b.items.map((it, i) => (
+              <li key={it.title}>
+                <span className="process-n" style={{ background: ink(it.tone ?? TONES[i % 4]) }}>{i + 1}</span>
+                <h3>{t(it.title)}</h3>{it.text && <p>{d(it.text)}</p>}
+              </li>
+            ))}
+          </ol>
+          {b.button && <div className="btns"><A b={b.button} /></div>}
         </Section>
       );
     case "quotes":

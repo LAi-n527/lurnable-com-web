@@ -67,7 +67,7 @@ export function Hero({ eyebrow, title, tagline, sub, buttons, side, children }:
   );
 }
 
-const GLANCE_ICON: Record<string, IconName> = { For: "person", Length: "calendar", Time: "clock", Rhythm: "clock", "You Get": "award", Price: "tag" };
+const GLANCE_ICON: Record<string, IconName> = { For: "person", Length: "calendar", Time: "clock", Rhythm: "clock", "You Get": "award", Price: "tag", "Working Since": "calendar", "Deepest Experience": "globe", Markets: "globe", Countries: "globe", Engagements: "clock", "Every Scope": "notes", "Selected Engagements": "folder", "Practice Areas": "briefcase", "The Deal": "check" };
 /** At a Glance, upgraded (v2): a tile per fact, price on lime. */
 export function Glance({ facts }: { facts: [string, string][] }) {
   return (

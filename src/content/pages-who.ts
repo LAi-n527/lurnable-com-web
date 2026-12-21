@@ -1,28 +1,7 @@
-import type { Block, Page } from "./types";
+import type { Page } from "./types";
 
 const BOOK = { label: "Book a Free Consultation", href: "/contact" };
 const TOOLS = { label: "Explore Free Tools", href: "https://lurnable.app/tools" };
-
-const SIDES: Block = { k: "cards", eyebrow: "Every Side of the Decision", title: "Every Side of the Decision",
-  intro: "An education market is many decisions at once. We look at each side before we recommend a route.", style: "icon", min: 260, items: [
-  { title: "Students", text: "What They Want to Study, Where & Why.", icon: "student", tone: "indigo" },
-  { title: "Parents", text: "What Families Weigh: Cost, Safety, Outcomes & Reputation.", icon: "family", tone: "gold" },
-  { title: "Institutions", text: "Where to Recruit, What to Offer & Which Partners to Choose.", icon: "university", tone: "coral" },
-  { title: "Investors", text: "Which Assets Hold Value, & What Regulation Puts at Risk.", icon: "briefcase", tone: "indigo" },
-  { title: "Governments", text: "Policy, Education Spending as a Share of GDP, & Skills Priorities.", icon: "building", tone: "gold" },
-  { title: "Between Countries", text: "Approvals, Recognition & the Bureaucracy of Cross-Border Partnerships.", icon: "globe", tone: "coral" },
-] };
-
-/* Checked against the lurnable-2027 code, 21 Dec 2026: country figures sync weekly (packages/data country_map);
-   anonymised cross-platform demand data and education-spend figures are not built yet, so not claimed. */
-const DATA_AI: Block = { k: "steps", eyebrow: "How We Use Data & AI", title: "How We Use Data & AI", tint: true,
-  intro: "Every recommendation rests on evidence from several sources. Technology helps us gather and summarise it; an experienced consultant decides.", items: [
-  { title: "What Families Actually Weigh", text: "We advise students and families every week across the UK, India, the UAE and beyond, so we hear first-hand what drives their choices: cost, outcomes, safety and reputation." },
-  { title: "Country Figures, Refreshed Weekly", text: "Our platform refreshes economic and labour-market figures for every country each week from the World Bank, OECD and WIPO, including growth, graduate unemployment and research spending." },
-  { title: "Our Own Data Since 2009", text: "Careers, courses, routes and institutions, built and checked by our team, including LIRA™, our institution ranking." },
-  { title: "AI Drafts, Consultants Decide", text: "AI helps us summarise research and draft findings faster. A consultant checks every finding and signs off every recommendation." },
-  { title: "Twenty Years on the Ground", text: "Working relationships with awarding bodies, institutions, governments and embassies turn the analysis into approvals and partnerships." },
-] };
 
 /**
  * From the marketing agent's copy decks (docs/marketing/copy/lurnable-com, PR 411, 21 Dec 2026).
@@ -246,98 +225,6 @@ export const WHO_PAGES: Page[] = [
         ["Is There a Safeguarding Requirement?", "Yes. Safeguarding is part of the first stage, and working with under-18s needs more checks."],
       ] },
       { k: "cta", title: "Learn the Method We Use Every Day", button: { label: "Start Learning", href: "/academy" }, secondary: { label: "Already Have a Credential? Check One", href: "/verify" } },
-    ],
-  },
-
-  // Governments (from the Institutions & Governments deck, retitled per the founder, 21 Dec 2026).
-  // To confirm: FAQ 3 "we don't act as a recruitment agent".
-  {
-    path: "governments", crumb: "Governments", metaTitle: "Education Strategy for Governments & Education Bodies",
-    description: "Education strategy, internationalisation & market entry for governments, awarding bodies and education bodies, from our work in the UK and India since 2005.",
-    hero: { eyebrow: "For Governments", title: "Education Strategy That Starts with the Learner",
-      lead: "Since 2005 we've helped governments, awarding bodies, colleges, schools and sports bodies plan new programmes, open in new countries and build international partnerships.",
-      buttons: [{ label: "Talk to Us", href: "/contact?topic=governments" }] },
-    blocks: [
-      { k: "cards", eyebrow: "The Questions We're Asked", title: "The Questions We're Asked", items: [
-        { title: "Should We Enter This Market?", text: "A new country looks promising on paper. Its rules, students and partners are another matter." },
-        { title: "How Do We Go International Properly?", text: "An international office is more than a recruitment target: it needs a policy, people and partners." },
-        { title: "Will This Programme Find Its Learners?", text: "A qualification or course can be well designed and still miss what students and employers need." },
-      ] },
-      { k: "cards", eyebrow: "What We Do", title: "What We Do", style: "icon", tint: true, button: { label: "Talk to Us", href: "/contact?topic=governments" }, items: [
-        { title: "Market Entry", text: "Testing demand, regulation and partners before an education provider opens in a new country, with the UK and India our deepest experience.", icon: "globe" },
-        { title: "Internationalisation", text: "Designing policies, offices and partnerships so international work is built in, not bolted on.", icon: "building" },
-        { title: "Programme Design", text: "Shaping qualifications and courses around what learners and employers need, including sport within the curriculum.", icon: "notes" },
-        { title: "New Schools & Colleges", text: "Planning how a new school, college or centre is set up in the UK or India.", icon: "school" },
-        { title: "Programme Capability with Governments", text: "Working with government bodies and embassies to build education programmes that last.", icon: "shield" },
-      ] },
-      SIDES, DATA_AI,
-      { k: "steps", eyebrow: "How It Runs", title: "How an Engagement Runs", items: [
-        { title: "A First Conversation", text: "What you're trying to achieve and by when." },
-        { title: "A Written Scope", text: "What we'll look at, what you'll receive and what it costs." },
-        { title: "Evidence First", text: "Data, regulation and the views of the learners you want to reach." },
-        { title: "A Plan You Can Act On", text: "Clear options, the trade-offs and a recommended route." },
-      ] },
-      { k: "text", eyebrow: "Our Work", title: "See What We've Delivered", text: "Eighteen selected engagements across market entry, accreditation, internationalisation, teacher development and sport, each described without naming the client.", link: { label: "Read Our Work", href: "/our-work" } },
-      { k: "logos", orgs: true, line: "Lurnable Ltd is on the UK Register of Learning Providers (UKPRN 10089493)." },
-      { k: "faq", title: "Questions We're Asked", items: [
-        ["Which Countries Do You Work In?", "Mostly the UK and India, and also the UAE, with experience across the US, Singapore and Australia."],
-        ["Do You Work with Governments Directly?", "Yes, with government bodies and embassies, on education programmes and capability."],
-        ["Is This Linked to Your Student Programmes?", "It's separate work, but it draws on what we learn every year from students and families making real decisions."],
-        ["How Are Engagements Priced?", "Each one is scoped and priced in writing before it starts."],
-      ] },
-      { k: "cta", title: "Tell Us Where You Want to Go Next", button: { label: "Talk to Us", href: "/contact?topic=governments" }, secondary: { label: "For Education Investors", href: "/investors" } },
-    ],
-  },
-
-  // Education Investors. To confirm: FAQ 1 and "supported" in the first proof line.
-  {
-    path: "investors", crumb: "Education Investors", metaTitle: "For Education Investors: Acquisitions & Builds",
-    description: "Advice for investors on education acquisitions in the UK and India, and hands-on help building UK education companies from scratch, team included.",
-    hero: { eyebrow: "For Education Investors", title: "Invest in Education with Someone Who Has Built It",
-      lead: "We advise investors on buying education businesses and help them build new UK education companies from the ground up, from licences and teams to the first learners.",
-      buttons: [{ label: "Talk to Us", href: "/contact?topic=investors" }] },
-    blocks: [
-      { k: "cards", eyebrow: "The Risks", title: "Where Education Deals Go Wrong", items: [
-        { title: "The Numbers Hide the Regulation", text: "Funding rules, registrations and inspection history can matter more than this year's revenue." },
-        { title: "Quality Is Hard to See From Outside", text: "Learner outcomes and staff strength rarely show up in a data room." },
-        { title: "A New Company Needs More Than Capital", text: "Without the right approvals, partners and people, a well-funded start-up stalls." },
-      ] },
-      { k: "cards", eyebrow: "How We Help", title: "How We Help", style: "icon", tint: true, button: { label: "Talk to Us", href: "/contact?topic=investors" }, items: [
-        { title: "Before You Buy", text: "Looking at a target's provision, compliance, reputation and learners, alongside your financial due diligence.", icon: "eye" },
-        { title: "Building From Scratch", text: "Setting up a new UK education company: structure, approvals, partners and the team to run it.", icon: "building" },
-        { title: "After the Deal", text: "Helping new owners settle the team, the programmes and the plan for growth.", icon: "up" },
-      ] },
-      SIDES, { ...DATA_AI, tint: false } as Block,
-      { k: "bullets", eyebrow: "Proof", title: "What We've Done", tint: true, items: [
-        "Set up a new UK education company for an investor in 2017–18, built its team, and supported its acquisition of a college.",
-        "Built UK education companies from scratch.",
-        "Worked with UK awarding bodies, colleges and schools, and with education bodies in India, since 2005.",
-      ], button: { label: "Read Our Work", href: "/our-work#entry", kind: "ink" } },
-      { k: "faq", title: "Questions Investors Ask", items: [
-        ["Which Kinds of Education Business Do You Look At?", "Colleges, training providers, schools and education services, mainly in the UK and India."],
-        ["Can You Name Past Clients?", "Not on this page. Client work is confidential, and we can talk through relevant experience in a meeting."],
-        ["Do You Replace Our Lawyers & Accountants?", "No. We work alongside them on the education side: provision, regulation, people and learners."],
-        ["How Is the Work Priced?", "Each engagement is scoped and priced in writing first."],
-      ] },
-      { k: "cta", title: "Talk to Us Before You Commit", button: { label: "Talk to Us", href: "/contact?topic=investors" }, secondary: { label: "Our Work with Governments", href: "/governments" } },
-    ],
-  },
-
-  // Hub for the single Home card.
-  {
-    path: "governments-investors", crumb: "Governments & Investors", metaTitle: "Governments & Education Investors",
-    description: "Education strategy and market entry for governments and education bodies, and acquisition and company-build advice for education investors, since 2005.",
-    hero: { eyebrow: "Governments & Investors", title: "Twenty Years of Building Education, Not Just Advising on It",
-      lead: "Since 2005 we've helped governments and education bodies plan programmes and enter new countries, and helped investors buy and build education companies.",
-      buttons: [{ label: "Talk to Us", href: "/contact?topic=governments-investors" }] },
-    blocks: [
-      { k: "cards", eyebrow: "Choose Your Route", title: "Who Are You?", min: 360, items: [
-        { title: "Governments & Education Bodies", text: "Market entry, internationalisation, programme design and new schools & colleges, with the UK and India our deepest experience.", href: "/governments", link: "For Governments", tone: "indigo" },
-        { title: "Education Investors", text: "Advice before you buy, hands-on help building a new UK education company, and support after the deal.", href: "/investors", link: "For Education Investors", tone: "gold" },
-      ] },
-      { k: "text", eyebrow: "Our Work", title: "Eighteen Engagements, No Client Names", text: "From a London school acquisition to British endorsement for diplomas in India, read how each engagement ran and what it delivered.", link: { label: "Read Our Work", href: "/our-work" } },
-      { k: "logos", orgs: true },
-      { k: "cta", title: "Tell Us What You're Planning", button: { label: "Talk to Us", href: "/contact?topic=governments-investors" } },
     ],
   },
 

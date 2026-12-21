@@ -8,7 +8,7 @@ import type { Page, Case } from "./types";
 
 const TALK = { label: "Talk to Us", href: "/contact?topic=governments-investors" };
 
-const ENTRY_INVESTMENT: Case[] = [
+export const ENTRY_INVESTMENT: Case[] = [
   { title: "UK Education Investment Assessment", client: "Private Investor", where: "UK", time: "5 Months",
     situation: "An investor from India wanted to know where to put capital in UK education: independent schools, language schools, student accommodation or education technology.",
     approach: "Primary and secondary research on schools for sale, projected returns for each shortlisted school, and site visits to test growth potential on the ground.",
@@ -31,7 +31,7 @@ const ENTRY_INVESTMENT: Case[] = [
     impact: "A strategic partnership proposal with a clear delivery model for online and on-campus study.", tone: "gold" },
 ];
 
-const PARTNERSHIPS: Case[] = [
+export const PARTNERSHIPS: Case[] = [
   { title: "British Endorsement for Vocational Diplomas", client: "Vocational Institution", where: "India & UK", time: "1 Year",
     situation: "A premium vocational institution wanted British endorsement for its diploma programmes.",
     approach: "Brought each programme up to the standards of British awarding bodies, then took them through validation.",
@@ -54,7 +54,7 @@ const PARTNERSHIPS: Case[] = [
     impact: "Partnerships built for student and teacher exchange, with benefits for both communities.", tone: "coral" },
 ];
 
-const INTERNATIONALISATION: Case[] = [
+export const INTERNATIONALISATION: Case[] = [
   { title: "Central International Students Office", client: "Private School Group", where: "India", time: "9 Months",
     situation: "One of India's leading private school groups wanted a single international office serving all its campuses.",
     approach: "Interviewed key stakeholders, wrote the recruitment policies and operating documents, and helped recruit and train the office's staff.",
@@ -65,7 +65,7 @@ const INTERNATIONALISATION: Case[] = [
     impact: "Qualified teachers placed on time, as each school's needs arose.", tone: "gold" },
 ];
 
-const TEACHERS: Case[] = [
+export const TEACHERS: Case[] = [
   { title: "UK Immersion for School Owners & Teachers", client: "FE College", where: "UK", time: "1 Week",
     situation: "School owners and teachers from India wanted first-hand experience of British teaching.",
     approach: "Designed a week of school visits, classroom observation and sessions on the British system, including special educational needs, plus all travel and stays.",
@@ -80,7 +80,7 @@ const TEACHERS: Case[] = [
     impact: "An enrichment programme the school's senior students took part in, in the UK.", tone: "gold" },
 ];
 
-const SPORT: Case[] = [
+export const SPORT: Case[] = [
   { title: "International Football Academy", client: "Former Professionals & Coaches", where: "UK & India", time: "1 Year",
     situation: "Coaches and former players in the UK and India wanted an academy that combined football with education.",
     approach: "Set up coaching with partner schools, linked to international foundation diplomas taken online or in the UK, over six months to two years.",
@@ -126,7 +126,7 @@ export const PROOF_PAGES: Page[] = [
         { quote: "I am amazed by the exhaustive analysis done by Lurnable in addressing my requirement of identifying a business opportunity in the educational investment sector.", who: "Private Investor, UK Education" },
         { quote: "The quality of teachers’ profiles provided by Lurnable has been impeccable.", who: "International School, India" },
       ] },
-      { k: "steps", eyebrow: "How We Work", title: "How an Engagement Runs", tint: true, items: [
+      { k: "process", eyebrow: "How We Work", title: "How an Engagement Runs", tint: true, items: [
         { title: "Define the Question", text: "What you need to decide, by when, and what success looks like." },
         { title: "Gather the Evidence", text: "Primary and secondary research, stakeholder interviews and site visits." },
         { title: "Recommend a Route", text: "Clear options, the trade-offs, and the route we'd take." },
