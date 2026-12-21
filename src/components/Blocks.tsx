@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ext } from "@/lib/ext";
 import type { ReactNode } from "react";
 import { Icon, Tick, type IconName } from "./Icon";
 import { title as formatTitle } from "@/lib/text";
@@ -55,7 +56,7 @@ export function Hero({ eyebrow, title, tagline, sub, buttons, side, children }:
             {buttons.map((b) => {
               const cls = `btn ${b.kind === "ghost" ? "btn-ghost-dark" : b.kind === "white" ? "btn-white" : "btn-lime"}`;
               return /^(https?:|mailto:)/.test(b.href)
-                ? <a key={b.label} href={b.href} className={cls}>{formatTitle(b.label)}</a>
+                ? <a key={b.label} href={b.href} className={cls} {...ext(b.href)}>{formatTitle(b.label)}</a>
                 : <Link key={b.label} href={b.href} className={cls}>{formatTitle(b.label)}</Link>;
             })}
           </div>
@@ -105,7 +106,7 @@ export function Card({ title, body, tone, icon, chip, href, more }:
     </>
   );
   const cls = `card${tone && !icon ? ` top-${tone}` : ""}`;
-  return href ? <Link href={href} className={cls}>{inner}</Link> : <div className={cls}>{inner}</div>;
+  return href ? (/^https?:/.test(href) ? <a href={href} className={cls} {...ext(href)}>{inner}</a> : <Link href={href} className={cls}>{inner}</Link>) : <div className={cls}>{inner}</div>;
 }
 
 export function Frame({ src, phoneSrc, alt }: { src: string; phoneSrc: string; alt: string }) {
@@ -126,7 +127,7 @@ export function Showcase({ eyebrow, title, body, ticks, screen, alt, link, flip 
         <h3>{formatTitle(title)}</h3>
         <p className="lede" style={{ fontSize: 17 }}>{body}</p>
         <ul className="ticks">{ticks.map((t) => <li key={t}><Tick />{formatTitle(t)}</li>)}</ul>
-        {link && (/^https?:/.test(link.href) ? <a href={link.href} className="more">{formatTitle(link.label)} →</a> : <Link href={link.href} className="more">{formatTitle(link.label)} →</Link>)}
+        {link && (/^https?:/.test(link.href) ? <a href={link.href} className="more" {...ext(link.href)}>{formatTitle(link.label)} →</a> : <Link href={link.href} className="more">{formatTitle(link.label)} →</Link>)}
       </div>
       <div>
         <Frame src={`/screens/${screen}.jpg`} phoneSrc={`/screens/${screen}_m.jpg`} alt={alt} />
