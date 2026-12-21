@@ -19,7 +19,7 @@ export default function Home() {
           eyebrow="Decision Intelligence for Education & Careers"
           title="Choose a Future That Fits Who You Are"
           sub="From subjects and courses to universities and careers, we help young people make each big decision with real evidence, one small step at a time, with an experienced advisor alongside."
-          buttons={[{ label: "Book a Free Consultation", href: CONSULT }, { label: "Explore Our Programmes", href: "#programmes", kind: "ghost" }]}
+          buttons={[{ label: "Explore Our Programmes", href: "#programmes" }, { label: "Book a Free Consultation", href: CONSULT, kind: "white" }]}
           side={<div className="ha-rotate"><script dangerouslySetInnerHTML={{ __html: ROTATE }} /><HeroEvidence /><HeroJourney /></div>}
         >
           <div className="hero-stats">
