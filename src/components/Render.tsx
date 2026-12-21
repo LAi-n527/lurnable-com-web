@@ -364,6 +364,18 @@ function BlockView({ b }: { b: Block }) {
           {b.button && <div className="btns"><A b={b.button} /></div>}
         </Section>
       );
+    case "books":
+      return (
+        <Section tint={b.tint}>
+          <Head eyebrow={b.eyebrow} title={b.title} />
+          <div className="books">{b.items.map((bk) => (
+            <a key={bk.title} className="book" href={bk.href} rel="noopener noreferrer">
+              <img src={bk.cover} alt={`Cover of ${bk.title} by ${bk.author}`} width={150} height={230} loading="lazy" />
+              <div><h3>{t(bk.title)}</h3>{bk.subtitle && <p className="sub">{t(bk.subtitle)}</p>}<p className="by">By {bk.author}</p><span className="more">See It on Amazon →</span></div>
+            </a>
+          ))}</div>
+        </Section>
+      );
     case "defs":
       return (
         <Section tint={b.tint}>

@@ -316,3 +316,14 @@ ul.plain { margin: 0; padding-left: 18px; color: var(--ink-soft); display: flex;
 .defs > div { background: #fff; border: 1px solid var(--line); border-left: 4px solid; border-radius: var(--radius); padding: 16px 18px; }
 .defs dt { font-weight: 700; color: var(--ink); }
 .defs dd { margin: 4px 0 0; color: var(--ink-soft); line-height: 1.5; }
+
+/* Student books */
+.books { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); }
+.book { display: flex; gap: 20px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; text-decoration: none; color: inherit; }
+.book img { width: 110px; height: auto; border-radius: 6px; box-shadow: 0 6px 18px rgb(0 0 0 / .14); flex: none; }
+.book h3 { margin: 0; font-family: var(--font-display); font-size: 20px; }
+.book .sub { margin: 4px 0 0; color: var(--ink-soft); font-size: var(--fs-small); }
+.book .by { margin: 10px 0 12px; font-weight: 600; }
+.book:hover .more, .book:focus-visible .more { text-decoration: underline; }
+/* Headings: balanced lines, no short word left hanging at a line end */
+h1, h2, .hero h1 { text-wrap: balance; }

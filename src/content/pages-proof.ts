@@ -144,7 +144,7 @@ export const PROOF_PAGES: Page[] = [
       buttons: [{ label: "Book a Free Consultation", href: "/contact" }] },
     blocks: [
       { k: "unis", eyebrow: "Where They Get Offers", title: "Where Our Students Have Received Offers",
-        intro: "We help students aim for leading universities, and they've received offers across the UK, Europe, India, Asia and Australasia. This list leaves out Oxford & Cambridge.",
+        intro: "We help students aim for leading universities, and they've received offers across the UK, Europe, India, Asia and Australasia. Highlights include multiple offers from Wageningen University & Research, ranked first in the world for agriculture & forestry (QS by Subject 2026), and a fully funded PhD offer from Victoria University of Wellington. This list leaves out Oxford & Cambridge.",
         foot: "Every offer was the student's own achievement. We guide the decision and the application; we never promise a place.",
         items: [
           { region: "United Kingdom", names: ["Imperial College London", "UCL", "LSE", "King's College London", "University of Edinburgh", "University of Manchester", "University of Warwick", "University of Bristol", "Durham University", "University of Glasgow", "University of Birmingham", "University of Southampton", "University of Leeds", "University of Sheffield", "University of Nottingham", "Queen Mary University of London", "Newcastle University", "University of Exeter", "University of York", "Cardiff University", "University of Liverpool", "Queen's University Belfast"] },
@@ -153,13 +153,9 @@ export const PROOF_PAGES: Page[] = [
           { region: "Singapore & Hong Kong", names: ["NUS", "NTU", "SMU", "HKU", "HKUST"] },
           { region: "Australia & New Zealand", names: ["UNSW Sydney", "University of Melbourne", "University of Sydney", "ANU", "Monash University", "University of Wollongong", "University of Auckland", "University of Otago", "Victoria University of Wellington"] },
         ] },
-      { k: "cards", eyebrow: "Standout Offers", title: "Standout Offers", min: 320, items: [
-        { title: "Multiple Offers From Wageningen University & Research", chip: "Netherlands", text: "Ranked first in the world for agriculture & forestry (QS by Subject 2026).", tone: "lime" },
-        { title: "A Fully Funded PhD Offer", chip: "New Zealand", text: "From Victoria University of Wellington.", tone: "indigo" },
-      ] },
-      { k: "cards", eyebrow: "Published Authors", title: "Books Written by Our Students", tint: true, min: 300, items: [
-        { title: "Planet Over Profits", chip: "Mrinali Niranjan", text: "A young reader's introduction to business, economics and sustainable innovation, published in November 2025.", href: "https://amzn.eu/d/0e3cpTj6", link: "See It on Amazon", tone: "lime" },
-        { title: "From Mystery to Medicine", chip: "Lohith Kiruba", text: "Published & Available on Amazon.", href: "https://a.co/d/05ofGLMY", link: "See It on Amazon", tone: "indigo" },
+      { k: "books", eyebrow: "Published Authors", title: "Books Written by Our Students", tint: true, items: [
+        { title: "Planet Over Profits", subtitle: "Building a Greener Future, One Idea at a Time", author: "Mrinali Niranjan", cover: "/books/planet-over-profits.jpg", href: "https://amzn.eu/d/0e3cpTj6" },
+        { title: "From Mystery to Medicine", author: "Lohith Kirubashankar", cover: "/books/from-mystery-to-medicine.jpg", href: "https://a.co/d/05ofGLMY" },
       ] },
       { k: "cards", eyebrow: "Beyond the Classroom", title: "Research, Projects & Ventures", style: "icon", min: 260, items: [
         { title: "Research Papers", text: "Students take a question they care about and see it through to a written, published paper.", icon: "notes", tone: "indigo" },
