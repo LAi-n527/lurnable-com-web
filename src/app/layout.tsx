@@ -23,7 +23,7 @@ const ORG_LD = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-GB">
+    <html lang="en-GB" suppressHydrationWarning>
       <body id="top">
         <a className="skip" href="#main">Skip to Content</a>
         {children}
