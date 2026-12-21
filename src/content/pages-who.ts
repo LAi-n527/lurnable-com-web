@@ -248,7 +248,7 @@ export const WHO_PAGES: Page[] = [
         { title: "Our Own Data", text: "Careers, courses, routes and institutions, built and checked by our team since 2009.", icon: "notes" },
         { title: "lurnable.ai", text: "The engine behind everything: one platform built for schools, colleges, families and advisors.", icon: "screen" },
       ] },
-      { k: "cards", eyebrow: "The Frameworks", title: "The Frameworks in One Line Each", intro: "We publish what each framework is for, not how it scores.", min: 200, items: [
+      { k: "cards", eyebrow: "The Frameworks", title: "The Frameworks in One Line Each", intro: "We publish what each framework is for, not how it scores.", min: 200, button: { label: "What Is Decision Intelligence?", href: "/decision-intelligence" }, items: [
         { title: "PRISM™", text: "The dimensions we look at to understand a student." },
         { title: "Career Decision Fit™", text: "How well a career fits a student's evidence." },
         { title: "LIRA™", text: "Our ranking of institutions." },
