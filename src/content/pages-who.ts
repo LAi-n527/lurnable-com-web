@@ -49,7 +49,7 @@ export const WHO_PAGES: Page[] = [
         "Working with students and families since 2006.",
         "Talks at 50+ institutions to about 25,000 students and parents.",
         "Families join online from the UK, India, the UAE and beyond, with routes for each country's system.",
-        "Our students have received offers from every Russell Group university, and from leading universities across Europe, Asia and Australasia.",
+        "Our students have received offers from leading universities across the UK, Europe, India, Asia and Australasia.",
       ], button: { label: "See Student Outcomes", href: "/student-outcomes", kind: "ink" } },
       { k: "panel", eyebrow: "Start Free", title: "Not Ready to Talk Yet?", text: "Our free tools on lurnable.app are a good place to start: careers to explore, Oxford & Cambridge college selectors and chances calculators.", button: TOOLS },
       { k: "faq", title: "Questions Parents Ask", items: [
