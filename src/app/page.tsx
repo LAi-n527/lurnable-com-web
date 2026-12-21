@@ -69,7 +69,7 @@ export default function Home() {
             <Showcase flip eyebrow="Atri, Our AI Coach" title="Atri Asks Questions, & Never Writes for Them" screen="atri" alt="Atri asking a question on a student’s personal statement"
               body="On a personal statement, Atri asks the question that makes a student think harder. A teacher or advisor approves every question first."
               ticks={["Every Atri Question Approved by a Teacher or Advisor", "The Student Is the Only Person Who Writes", "Every Version Kept, So Progress Shows"]}
-              link={{ label: "Meet Atri", href: "/atri" }} />
+              link={{ label: "Meet Atri", href: "/technology" }} />
             <Showcase eyebrow="For Schools & Colleges" title="Teachers See What Needs Them First" screen="staff" alt="A teacher’s home page in Lurnable"
               body="Schools use the same platform for every student, with the work to check and the students who’ve gone quiet at the top."
               ticks={["Work to Check, Most Urgent First", "Students Who’ve Gone Quiet, Spotted Early", "Evidence for the Gatsby Benchmarks & NEP 2020"]}
@@ -90,7 +90,7 @@ export default function Home() {
               <div className="stat"><b style={{ color: "var(--lime)" }}>{COUNTS.careerFields}</b><span>Career Fields Mapped</span></div>
               <div className="stat"><b style={{ color: "#a5b4fc" }}>{COUNTS.careers}</b><span>Careers Placed in Fields</span></div>
               <div className="stat"><b style={{ color: "var(--gold-soft)" }}>{COUNTS.routes}</b><span>Approved Study &amp; Training Routes</span></div>
-              <div className="stat"><b style={{ color: "#f8b4b0" }}>{COUNTS.systems}</b><span>Education Systems: UK, India, UAE &amp; US</span></div>
+              <div className="stat"><b style={{ color: "#f8b4b0" }}>2009</b><span>Building Our Own Data Since</span></div>
             </div>
           </div>
         </section>
@@ -107,7 +107,7 @@ export default function Home() {
               <h2>Your Guide to Better Decisions</h2>
               <p className="lede">Atri, our AI coach, helps students slow down, ask better questions, compare options and take the next step with confidence. Atri doesn’t decide for them; Atri helps them think until they can.</p>
               <div className="btns" style={{ gap: 8 }}><Chip tone="indigo">Asks Better Questions</Chip><Chip tone="gold">Explains the Evidence</Chip><Chip tone="lime">Advisor Approved</Chip></div>
-              <Link href="/atri" className="more">Meet Atri →</Link>
+              <Link href="/technology" className="more">Meet Atri →</Link>
             </div>
           </div>
         </Section>

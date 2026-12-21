@@ -42,6 +42,8 @@ const SITES = [
   { href: "https://skilluble.com", label: "Skilluble" },
 ];
 const LEGAL = [
+  { href: "/our-work", label: "Our Work" },
+  { href: "/student-outcomes", label: "Student Outcomes" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },

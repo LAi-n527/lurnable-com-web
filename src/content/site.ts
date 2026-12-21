@@ -53,4 +53,4 @@ export const WHO: { icon: IconName; tone: Tone; title: string; body: string; mor
 ];
 
 /** Figures shown publicly. Routes count only founder-approved routes (school build agent, 21 Dec 2026). */
-export const COUNTS = { careerFields: "130", careers: "4,200+", routes: "900+", systems: "4" };
+export const COUNTS = { careerFields: "130", careers: "4,200+", routes: "900+" };

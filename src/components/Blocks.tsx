@@ -39,7 +39,7 @@ export function Section({ children, tint, id, narrow }: { children: ReactNode; t
   );
 }
 
-type Btn = { label: string; href: string; kind?: "lime" | "ghost" };
+type Btn = { label: string; href: string; kind?: "lime" | "ghost" | "ink" };
 export function Hero({ eyebrow, title, tagline, sub, buttons, side, children }:
   { eyebrow: string; title: ReactNode; tagline?: string; sub: string; buttons: Btn[]; side?: ReactNode; children?: ReactNode }) {
   return (
@@ -52,9 +52,12 @@ export function Hero({ eyebrow, title, tagline, sub, buttons, side, children }:
           {tagline && <p className="tagline">{tagline}</p>}
           <p className="sub">{sub}</p>
           <div className="btns">
-            {buttons.map((b) => (
-              <Link key={b.label} href={b.href} className={`btn ${b.kind === "ghost" ? "btn-ghost-dark" : "btn-lime"}`}>{formatTitle(b.label)}</Link>
-            ))}
+            {buttons.map((b) => {
+              const cls = `btn ${b.kind === "ghost" ? "btn-ghost-dark" : "btn-lime"}`;
+              return /^(https?:|mailto:)/.test(b.href)
+                ? <a key={b.label} href={b.href} className={cls}>{formatTitle(b.label)}</a>
+                : <Link key={b.label} href={b.href} className={cls}>{formatTitle(b.label)}</Link>;
+            })}
           </div>
           {children}
         </div>
@@ -123,7 +126,7 @@ export function Showcase({ eyebrow, title, body, ticks, screen, alt, link, flip 
         <h3>{formatTitle(title)}</h3>
         <p className="lede" style={{ fontSize: 17 }}>{body}</p>
         <ul className="ticks">{ticks.map((t) => <li key={t}><Tick />{formatTitle(t)}</li>)}</ul>
-        {link && <Link href={link.href} className="more">{formatTitle(link.label)} →</Link>}
+        {link && (/^https?:/.test(link.href) ? <a href={link.href} className="more">{formatTitle(link.label)} →</a> : <Link href={link.href} className="more">{formatTitle(link.label)} →</Link>)}
       </div>
       <div>
         <Frame src={`/screens/${screen}.jpg`} phoneSrc={`/screens/${screen}_m.jpg`} alt={alt} />
