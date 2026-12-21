@@ -3,6 +3,9 @@ import { SiteHeader, SiteFooter, CONSULT } from "@/components/Chrome";
 import { Hero, Frame, Head, Section, Showcase, LogoGrid, Card, IconBadge, Cta, Eyebrow, Chip } from "@/components/Blocks";
 import { SUPPORTED, ORGS, PROGRAMMES, WHO, COUNTS } from "@/content/site";
 import { title as formatTitle } from "@/lib/text";
+import { HeroJourney, HeroEvidence } from "@/components/HeroArt";
+
+const HERO = process.env.HERO; // "journey" | "evidence"; unset keeps the current screen
 
 export default function Home() {
   return (
@@ -14,7 +17,7 @@ export default function Home() {
           title="Choose a Future That Fits Who You Are"
           sub="From subjects and courses to universities and careers, we help young people make each big decision with real evidence, one small step at a time, with an experienced advisor alongside."
           buttons={[{ label: "Book a Free Consultation", href: CONSULT }, { label: "Explore Our Programmes", href: "#programmes", kind: "ghost" }]}
-          side={<div className="hero-shot"><Frame src="/screens/hero.jpg" phoneSrc="/screens/hero_m.jpg" alt="A student’s big decision in Lurnable: where they’re leaning after their GCSEs" /></div>}
+          side={HERO === "journey" ? <HeroJourney /> : HERO === "evidence" ? <HeroEvidence /> : <div className="hero-shot"><Frame src="/screens/hero.jpg" phoneSrc="/screens/hero_m.jpg" alt="A student’s big decision in Lurnable: where they’re leaning after their GCSEs" /></div>}
         >
           <div className="hero-stats">
             <div><b>2005</b><span>Guiding Decisions Since</span></div>
