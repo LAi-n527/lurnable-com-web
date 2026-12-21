@@ -21,5 +21,12 @@
       "source": "/:path*",
       "destination": "https://lurnable-design.replit.app/:path*"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/intellectual-property",
+      "destination": "/terms#intellectual-property",
+      "permanent": true
+    }
   ]
 }

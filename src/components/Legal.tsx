@@ -9,7 +9,7 @@ const LEGAL = raw as Record<"privacy" | "terms" | "cookies", Doc>;
 
 export function legalMetadata(key: keyof typeof LEGAL): Metadata {
   const d = LEGAL[key];
-  return { title: `${d.title} | Lurnable`, description: d.description, alternates: { canonical: `/${key}` } };
+  return { title: d.title, description: d.description, alternates: { canonical: `/${key}` } };
 }
 
 export function LegalPage({ doc }: { doc: keyof typeof LEGAL }) {

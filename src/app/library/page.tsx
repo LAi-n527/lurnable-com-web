@@ -8,7 +8,7 @@ import { ARTICLES, byCategory } from "@/content/library";
 // Wording from the live Library page (Replit client/src/pages/library.tsx); "Written by CDI™ certified advisors" dropped from the
 // description, as marketing asked (inbox, 21 Dec 2026).
 export const metadata: Metadata = {
-  title: "Decision Library — Career & Education Insights by Lurnable",
+  title: { absolute: "Decision Library — Career & Education Insights by Lurnable" },
   description: "120+ expert articles on Decision Intelligence, career clarity, subject choices, university decisions, future of work, and family guidance, covering GCSE, A-Levels, IB, CBSE, and more.",
   alternates: { canonical: "/library" },
   openGraph: { title: "Decision Library", url: "/library", siteName: "Lurnable", type: "website" },

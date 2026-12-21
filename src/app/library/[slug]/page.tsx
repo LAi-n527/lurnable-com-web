@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const a = find((await params).slug);
   if (!a) return {};
   return {
-    title: `${a.title} · Lurnable`,
+    title: a.title,
     description: a.meta_description,
     alternates: { canonical: `/library/${a.slug}` },
     openGraph: { title: a.title, description: a.meta_description, url: `/library/${a.slug}`, siteName: "Lurnable", type: "article" },
