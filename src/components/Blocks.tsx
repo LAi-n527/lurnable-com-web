@@ -39,7 +39,7 @@ export function Section({ children, tint, id, narrow }: { children: ReactNode; t
   );
 }
 
-type Btn = { label: string; href: string; kind?: "lime" | "ghost" | "ink" };
+type Btn = { label: string; href: string; kind?: "lime" | "ghost" | "ink" | "white" };
 export function Hero({ eyebrow, title, tagline, sub, buttons, side, children }:
   { eyebrow: string; title: ReactNode; tagline?: string; sub: string; buttons: Btn[]; side?: ReactNode; children?: ReactNode }) {
   return (
@@ -53,7 +53,7 @@ export function Hero({ eyebrow, title, tagline, sub, buttons, side, children }:
           <p className="sub">{sub}</p>
           <div className="btns">
             {buttons.map((b) => {
-              const cls = `btn ${b.kind === "ghost" ? "btn-ghost-dark" : "btn-lime"}`;
+              const cls = `btn ${b.kind === "ghost" ? "btn-ghost-dark" : b.kind === "white" ? "btn-white" : "btn-lime"}`;
               return /^(https?:|mailto:)/.test(b.href)
                 ? <a key={b.label} href={b.href} className={cls}>{formatTitle(b.label)}</a>
                 : <Link key={b.label} href={b.href} className={cls}>{formatTitle(b.label)}</Link>;
