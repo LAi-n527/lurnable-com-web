@@ -50,6 +50,7 @@ const SITES = [
 ];
 const LEGAL = [
   { href: "/decision-intelligence", label: "Decision Intelligence" },
+  { href: "/library", label: "Decision Library" },
   { href: "/our-work", label: "Our Work" },
   { href: "/student-outcomes", label: "Student Outcomes" },
   { href: "/contact", label: "Contact" },
