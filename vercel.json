@@ -127,6 +127,21 @@
       "source": "/ucp-school-leavers",
       "destination": "/ucp",
       "permanent": true
+    },
+    {
+      "source": "/atri-story",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/partners",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/social-impact",
+      "destination": "/about",
+      "permanent": true
     }
   ]
 }
