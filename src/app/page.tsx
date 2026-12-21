@@ -3,6 +3,12 @@ import { SiteHeader, SiteFooter, CONSULT } from "@/components/Chrome";
 import { Hero, Frame, Head, Section, Showcase, LogoGrid, Card, IconBadge, Cta, Eyebrow, Chip } from "@/components/Blocks";
 import { SUPPORTED, ORGS, PROGRAMMES, WHO, COUNTS } from "@/content/site";
 import { title as formatTitle } from "@/lib/text";
+import { HeroJourney, HeroEvidence } from "@/components/HeroArt";
+
+// The hero art takes turns: Evidence for one week, then Journey for the next, switching every ROTATE_DAYS days.
+// Add ?hero=journey or ?hero=evidence to the address to see one on demand. Without scripts, Evidence shows.
+const ROTATE_DAYS = 7;
+const ROTATE = `(function(){var q=location.search.match(/hero=(journey|evidence)/);var n=Math.floor(Date.now()/864e5/${ROTATE_DAYS});document.documentElement.setAttribute("data-hero",q?q[1]:(n%2?"journey":"evidence"));})();`;
 
 export default function Home() {
   return (
@@ -14,7 +20,7 @@ export default function Home() {
           title="Choose a Future That Fits Who You Are"
           sub="From subjects and courses to universities and careers, we help young people make each big decision with real evidence, one small step at a time, with an experienced advisor alongside."
           buttons={[{ label: "Book a Free Consultation", href: CONSULT }, { label: "Explore Our Programmes", href: "#programmes", kind: "ghost" }]}
-          side={<div className="hero-shot"><Frame src="/screens/hero.jpg" phoneSrc="/screens/hero_m.jpg" alt="A student’s big decision in Lurnable: where they’re leaning after their GCSEs" /></div>}
+          side={<div className="ha-rotate"><script dangerouslySetInnerHTML={{ __html: ROTATE }} /><HeroEvidence /><HeroJourney /></div>}
         >
           <div className="hero-stats">
             <div><b>2005</b><span>Guiding Decisions Since</span></div>
