@@ -144,11 +144,12 @@ export const PROOF_PAGES: Page[] = [
       buttons: [{ label: "Book a Free Consultation", href: "/contact" }] },
     blocks: [
       { k: "unis", eyebrow: "Where They Get Offers", title: "Where Our Students Have Received Offers",
-        intro: "We help students aim for leading universities, and they've received offers across the UK, Europe, Asia and Australasia. This list leaves out Oxford & Cambridge.",
+        intro: "We help students aim for leading universities, and they've received offers across the UK, Europe, India, Asia and Australasia. This list leaves out Oxford & Cambridge.",
         foot: "Every offer was the student's own achievement. We guide the decision and the application; we never promise a place.",
         items: [
           { region: "United Kingdom · Every Russell Group University", names: ["Imperial College London", "UCL", "LSE", "King's College London", "University of Edinburgh", "University of Manchester", "University of Warwick", "University of Bristol", "Durham University", "University of Glasgow", "University of Birmingham", "University of Southampton", "University of Leeds", "University of Sheffield", "University of Nottingham", "Queen Mary University of London", "Newcastle University", "University of Exeter", "University of York", "Cardiff University", "University of Liverpool", "Queen's University Belfast"] },
           { region: "Europe", names: ["ETH Zurich", "Sciences Po", "Technical University of Munich", "LMU Munich", "Heidelberg University", "Freie Universität Berlin", "Wageningen University & Research", "Lund University", "KTH Royal Institute of Technology", "Uppsala University", "Stockholm University"] },
+          { region: "India", names: ["Ashoka University", "FLAME University", "Shiv Nadar University", "IIM Bangalore", "Christ University"] },
           { region: "Singapore & Hong Kong", names: ["NUS", "NTU", "SMU", "HKU", "HKUST"] },
           { region: "Australia & New Zealand", names: ["UNSW Sydney", "University of Melbourne", "University of Sydney", "ANU", "Monash University", "University of Wollongong", "University of Auckland", "University of Otago", "Victoria University of Wellington"] },
         ] },
