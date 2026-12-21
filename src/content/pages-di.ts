@@ -181,11 +181,11 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "How is it different from decision intelligence in business?",
-            "In business, decision intelligence usually means data and analytics for company decisions. Lurnable's use is personal and educational: helping young people aged 11 to 21 make choices about their own education and career."
+            "In business, decision intelligence usually means data and analytics for company decisions. Lurnable's use is personal and educational: helping young people, from age 11 through school, college and university, make choices about their own education and career."
           ],
           [
             "Who is it for?",
-            "Students aged 11 to 21, their parents, and the schools, colleges and universities that support them, in the UK, India and the UAE."
+            "Students from age 11 through school, college and university, their parents, and the schools, colleges and universities that support them, in the UK, India and the UAE."
           ],
           [
             "Does Lurnable publish how its frameworks score?",
@@ -527,7 +527,7 @@ export const DI_PAGES: Page[] = [
     "path": "decision-intelligence/for-students",
     "crumb": "For Students",
     "metaTitle": "Decision Intelligence for Students: Find Your Direction",
-    "description": "Not sure what to study or which career fits? Decision intelligence gives students aged 11 to 21 a calm, step-by-step way to work it out with evidence.",
+    "description": "Not sure what to study or which career fits? Decision intelligence gives students from age 11 a calm, step-by-step way to work it out with evidence.",
     "blocks": [
       {
         "k": "cards",
@@ -667,7 +667,7 @@ export const DI_PAGES: Page[] = [
       }
     ],
     "hero": {
-      "eyebrow": "For Students · Ages 11 to 21",
+      "eyebrow": "For Students · Age 11+",
       "title": "You're Not Confused. You're Overwhelmed. There's a Difference.",
       "lead": "Confusion means you don't have enough information. Overwhelm means you have too much and no way to sort it. Decision intelligence gives you that way: understand yourself, look at real options, test them, then decide.",
       "buttons": [

@@ -67,7 +67,7 @@ export const WHO_PAGES: Page[] = [
   // Students
   {
     path: "students", crumb: "Students", metaTitle: "For Students: Work Out What's Next",
-    description: "Free tools for students aged 11 to 21: explore careers, check your chances, compare colleges and countries. Then get an advisor if you want one.",
+    description: "Free tools for students from age 11: explore careers, check your chances, compare colleges and countries. Then get an advisor if you want one.",
     hero: { eyebrow: "For Students", title: "Your Future, Worked Out One Step at a Time",
       lead: "You don't need a five-year plan. You need the next good step. Our free tools help you find it, and you can ask for an advisor whenever you want one.",
       buttons: [TOOLS] },
