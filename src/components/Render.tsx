@@ -364,6 +364,15 @@ function BlockView({ b }: { b: Block }) {
           {b.button && <div className="btns"><A b={b.button} /></div>}
         </Section>
       );
+    case "defs":
+      return (
+        <Section tint={b.tint}>
+          <Head eyebrow={b.eyebrow} title={b.title} lede={b.intro} />
+          <dl className="defs">{b.items.map(([term, def], i) => (
+            <div key={term} style={{ borderLeftColor: ink(TONES[i % 4]) }}><dt>{term}</dt><dd>{def}</dd></div>
+          ))}</dl>
+        </Section>
+      );
     case "quotes":
       return (
         <Section tint={b.tint}>

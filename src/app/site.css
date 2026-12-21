@@ -310,3 +310,9 @@ ul.plain { margin: 0; padding-left: 18px; color: var(--ink-soft); display: flex;
   .process li { padding: 0 0 22px 60px; min-height: 40px; }
   .process li::before { top: 44px; bottom: 0; left: 19px; right: auto; border-top: 0; border-left: 2px dashed var(--line); }
 }
+
+/* Definitions, word for word (answer engines quote these) */
+.defs { margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.defs > div { background: #fff; border: 1px solid var(--line); border-left: 4px solid; border-radius: var(--radius); padding: 16px 18px; }
+.defs dt { font-weight: 700; color: var(--ink); }
+.defs dd { margin: 4px 0 0; color: var(--ink-soft); line-height: 1.5; }

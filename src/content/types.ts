@@ -34,6 +34,7 @@ export type Block =
   | { k: "quotes"; eyebrow: string; title: string; items: { quote: string; who: string }[]; tint?: boolean }
   | { k: "sides"; eyebrow: string; title: string; intro?: string; centre: string; centreSub?: string; items: Item[]; tint?: boolean }
   | { k: "process"; eyebrow: string; title: string; intro?: string; items: Item[]; tint?: boolean; button?: Btn }
+  | { k: "defs"; eyebrow: string; title: string; intro?: string; items: [string, string][]; tint?: boolean }
   | { k: "unis"; eyebrow: string; title: string; intro?: string; items: { region: string; names: string[] }[]; foot?: string; tint?: boolean };
 
 /** An anonymised engagement: client named by type only, never by name. */
