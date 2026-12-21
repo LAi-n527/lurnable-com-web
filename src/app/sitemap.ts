@@ -15,6 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...ARTICLES.map((a) => ({ url: `${base}/library/${a.slug}`, priority: 0.5 })),
     ...["privacy", "terms", "cookies"].map((k) => ({ url: `${base}/${k}`, priority: 0.2 })),
     // Public pages that stay on the current platform
-    ...["contact", "advisors", "academy"].map((k) => ({ url: `${base}/${k}`, priority: 0.6 })),
+    ...["contact", "advisors"].map((k) => ({ url: `${base}/${k}`, priority: 0.6 })),
   ];
 }

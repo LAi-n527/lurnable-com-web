@@ -1,0 +1,53 @@
+import type { Metadata } from "next";
+import { SiteHeader, SiteFooter } from "@/components/Chrome";
+import { PageTop } from "@/components/PageTop";
+import { ContactForm } from "@/components/ContactForm";
+
+// Same content as the current Contact page (Replit client/src/pages/contact.tsx), in the new design.
+// The form still posts to /api/contact on the current platform until the lurnable.ai Front Desk is ready.
+export const metadata: Metadata = {
+  title: "Contact Lurnable: Get in Touch",
+  description: "Get in touch with Lurnable. WhatsApp us in the UK (+44 78719 54545) or India (+91 91590 54545), or send us a message.",
+  alternates: { canonical: "/contact" },
+};
+
+const DIRECT = [
+  { href: "https://wa.me/447871954545", label: "WhatsApp or Call (UK)", value: "+44 78719 54545" },
+  { href: "https://wa.me/919159054545", label: "WhatsApp or Call (India)", value: "+91 91590 54545" },
+];
+const SOCIAL = [
+  { href: "https://www.facebook.com/lurnable", label: "Facebook" },
+  { href: "https://www.linkedin.com/company/lurnable", label: "LinkedIn" },
+  { href: "https://www.instagram.com/lurnable/", label: "Instagram" },
+];
+
+export default function Page() {
+  return (
+    <>
+      <SiteHeader current="/contact" />
+      <main id="main">
+        <PageTop eyebrow="Contact" title="We're Here When You Need Us" sub="For Families, Schools, Institutions & Partners" />
+        <section className="section">
+          <div className="wrap contact">
+            <div className="contact-form">
+              <h2>Send Us a Message</h2>
+              <ContactForm />
+            </div>
+            <aside className="contact-side" aria-label="Other ways to reach us">
+              <h2>Or Reach Us Directly</h2>
+              {DIRECT.map((d) => (
+                <a key={d.href} href={d.href} target="_blank" rel="noopener noreferrer" className="contact-card">
+                  <span>{d.label}</span><b>{d.value}</b>
+                </a>
+              ))}
+              <p className="contact-social">
+                {SOCIAL.map((s) => <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a>)}
+              </p>
+            </aside>
+          </div>
+        </section>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}

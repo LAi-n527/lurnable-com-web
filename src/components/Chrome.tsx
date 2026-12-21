@@ -3,16 +3,18 @@ import { Icon } from "./Icon";
 import { BackToTop } from "./BackToTop";
 import { ext } from "@/lib/ext";
 
-// Header: who it's for, then the main action. Technology and About live in the footer.
+// Header: who it's for ("for" in lower-case italics), then the main action.
+const L = (n: { label: string; pre?: boolean }) => n.pre ? <span><i className="for">for</i>&nbsp;{n.label}</span> : n.label;
+// Technology and About live in the footer.
 const NAV = [
   { href: "/advisory", label: "Advisory" },
-  { label: "For Institutions", items: [
+  { label: "Institutions", pre: true, items: [
     { href: "/schools-colleges", label: "Schools & Colleges" },
     { href: "/universities", label: "Universities" },
     { href: "/governments-investors", label: "Governments & Investors" },
   ] },
-  { href: "/families", label: "For Parents" },
-  { href: "/students", label: "For Students" },
+  { href: "/families", label: "Parents", pre: true },
+  { href: "/students", label: "Students", pre: true },
 ] as const;
 
 export const CONSULT = "/contact";
@@ -31,11 +33,11 @@ export function SiteHeader({ current }: { current?: string }) {
         <nav className="nav" aria-label="Main">
           {NAV.map((n) => "items" in n ? (
             <div key={n.label} className="nav-group">
-              <button type="button" className="link" aria-haspopup="true">{n.label} <Icon name="chevron-down" /></button>
+              <button type="button" className="link" aria-haspopup="true">{L(n)} <Icon name="chevron-down" /></button>
               <div className="nav-menu">{n.items.map((i) => <Link key={i.href} href={i.href} aria-current={current === i.href ? "page" : undefined}>{i.label}</Link>)}</div>
             </div>
           ) : (
-            <Link key={n.href} href={n.href} className="link" aria-current={current === n.href ? "page" : undefined}>{n.label}</Link>
+            <Link key={n.href} href={n.href} className="link" aria-current={current === n.href ? "page" : undefined}>{L(n)}</Link>
           ))}
           <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
         </nav>
@@ -43,8 +45,8 @@ export function SiteHeader({ current }: { current?: string }) {
           <summary className="menu-toggle" aria-label="Open menu"><Icon name="menu" /></summary>
           <div className="menu-panel">
             {NAV.map((n) => "items" in n ? (
-              <div key={n.label} className="menu-group"><p className="menu-label">{n.label}</p>{n.items.map((i) => <Link key={i.href} href={i.href}>{i.label}</Link>)}</div>
-            ) : <Link key={n.href} href={n.href}>{n.label}</Link>)}
+              <div key={n.label} className="menu-group"><p className="menu-label">{L(n)}</p>{n.items.map((i) => <Link key={i.href} href={i.href}>{i.label}</Link>)}</div>
+            ) : <Link key={n.href} href={n.href}>{L(n)}</Link>)}
             <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
           </div>
         </details>
