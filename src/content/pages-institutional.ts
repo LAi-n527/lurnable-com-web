@@ -67,7 +67,6 @@ export const INSTITUTIONAL_PAGES: Page[] = [
         items: pick([...PARTNERSHIPS, ...SPORT, ...INTERNATIONALISATION], ["British Endorsement for Vocational Diplomas", "Grassroots Football Academy Development", "Central International Students Office"]) },
       DATA_AI,
       PROCESS,
-      { k: "logos", orgs: true, line: "Lurnable Ltd is on the UK Register of Learning Providers (UKPRN 10089493)." },
       { k: "faq", title: "Questions We're Asked", items: [
         ["Which Countries Do You Work In?", "Mostly the UK and India, and also the UAE, with experience across the US, Singapore and Australia."],
         ["Do You Work with Governments Directly?", "Yes, with government bodies and embassies, on education programmes and capability."],
@@ -126,7 +125,6 @@ export const INSTITUTIONAL_PAGES: Page[] = [
       ] },
       SIDES(true),
       DATA_AI,
-      { k: "logos", orgs: true },
       { k: "cta", title: "Tell Us What You're Planning", button: { label: "Talk to Us", href: "/contact?topic=governments-investors" }, secondary: { label: "Read Our Work", href: "/our-work" } },
     ],
   },

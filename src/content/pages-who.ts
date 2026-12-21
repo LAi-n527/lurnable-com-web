@@ -138,7 +138,7 @@ export const WHO_PAGES: Page[] = [
         { title: "UK FE Colleges", text: "Placements, host checks, T Levels and apprenticeships alongside guidance.", href: "https://lurnable.ai/colleges-universities", link: "FE Colleges" },
         { title: "Schools in India & the UAE", text: "Routes and entrance exams for each country's system.", href: "https://lurnable.ai/schools", link: "India & the UAE" },
       ] },
-      { k: "logos", orgs: true, line: "We've also given talks at 50+ institutions to about 25,000 students and parents." },
+      { k: "bullets", eyebrow: "Proof", title: "Why Schools Work With Us", tint: true, items: ["Working with schools, colleges and awarding bodies in the UK and India since 2005.", "Talks at 50+ institutions to about 25,000 students and parents."] },
       { k: "faq", title: "Questions Schools Ask", items: [
         ["How Is Lurnable Priced for Schools?", "With one flat licence for the institution, not a charge per student. lurnable.ai shows the details and lets you request a quote."],
         ["Who Sees Students' Assessment Results?", "Advisors, counsellors and safeguarding leads who work with the student. Not every teacher, and not parents."],

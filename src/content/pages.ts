@@ -36,7 +36,7 @@ export const PAGES: Page[] = [
         { title: "One Step at a Time", text: "Big Choices Are Broken into Small Tasks a Student Can Do This Week", icon: "calendar" },
         { title: "People Decide", text: "Atri Drafts & Nudges, an Advisor or Counsellor Approves, & Students Reflect Before Parents Respond", icon: "person" },
       ] },
-      { k: "logos", supported: true, orgs: true },
+      { k: "logos", supported: true },
       { k: "platforms", title: "Where to Find Us" },
       { k: "cta", title: "Talk to Us", line: "Families, schools, colleges & partners: start with a free consultation.", button: BOOK },
     ],
