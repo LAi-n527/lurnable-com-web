@@ -25,7 +25,7 @@ export default function Home() {
           <div className="hero-stats">
             <div><b>2005</b><span>Guiding Decisions Since</span></div>
             <div><b>25,000</b><span>Students &amp; Parents Reached</span></div>
-            <div><b>220+</b><span>Countries Using Our Free Tools</span></div>
+            <div><b>50+</b><span>Institutions Where We&apos;ve Spoken</span></div>
           </div>
         </Hero>
         <div className="after-hero" />

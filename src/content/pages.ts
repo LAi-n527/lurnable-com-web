@@ -29,7 +29,7 @@ export const PAGES: Page[] = [
       { k: "cards", eyebrow: "What We Do", title: "Advisory, Technology & Free Tools", tint: true, items: [
         { title: "Personal Advisory", text: "Polymaths, UCP & UEP: Advisor-Led Programmes That Take Students from Exploring to Deciding to Applying", href: "/advisory", link: "Our Programmes", tone: "gold" },
         { title: "Technology for Schools & Colleges", text: "lurnable.ai Brings Guidance Every Student Uses, with Evidence for the Gatsby Benchmarks, NEP 2020 & More", href: "https://lurnable.ai", link: "Visit lurnable.ai", tone: "indigo" },
-        { title: "Free Decision Tools", text: "College Selectors, Chances Calculators, Careers & Guides on lurnable.app, Used in 220+ Countries", href: "https://lurnable.app", link: "Visit lurnable.app", tone: "coral" },
+        { title: "Free Decision Tools", text: "College Selectors, Chances Calculators, Careers & Guides on lurnable.app", href: "https://lurnable.app", link: "Visit lurnable.app", tone: "coral" },
       ] },
       { k: "cards", eyebrow: "How We Work", title: "Three Promises", style: "icon", items: [
         { title: "Evidence, Not Guesswork", text: "Every Suggestion Shows What It Rests on & What Counts Against It, Using Official, Dated Data", icon: "eye" },
