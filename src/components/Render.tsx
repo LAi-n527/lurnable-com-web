@@ -344,7 +344,11 @@ function BlockView({ b }: { b: Block }) {
           <div className="unis">{b.items.map((g, i) => (
             <div key={g.region} className="uni-group">
               <h3 style={{ color: ink(TONES[i % 4]) }}>{g.region}</h3>
-              <ul>{g.names.map((n) => <li key={n}>{n}</li>)}</ul>
+              <ul>{g.names.slice(0, 8).map((n) => <li key={n}>{n}</li>)}</ul>
+              {g.names.length > 8 && (
+                <details className="uni-more"><summary>Show All {g.names.length}</summary>
+                  <ul>{g.names.slice(8).map((n) => <li key={n}>{n}</li>)}</ul></details>
+              )}
             </div>))}</div>
           {b.foot && <p className="small-note">{b.foot}</p>}
         </Section>
