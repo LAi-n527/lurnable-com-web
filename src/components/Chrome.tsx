@@ -72,7 +72,7 @@ const COLUMNS = [
     { href: "/universities", label: "Universities" }, { href: "/ladi", label: "Advisors" }, { href: "/governments-investors", label: "Governments & Investors" },
   ] },
   { title: "Lurnable", links: [
-    { href: "/about", label: "About" }, { href: "/technology", label: "Technology" }, { href: "/decision-intelligence", label: "Decision Intelligence" },
+    { href: "/about", label: "About" }, { href: "/technology", label: "Technology" }, { href: "/how-we-use-ai", label: "How We Use AI" }, { href: "/decision-intelligence", label: "Decision Intelligence" },
     { href: "/library", label: "Decision Library" }, { href: "/our-work", label: "Our Work" }, { href: "/contact", label: "Contact" },
   ] },
   { title: "Our Platforms", links: SITES },
