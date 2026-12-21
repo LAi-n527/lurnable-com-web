@@ -20,7 +20,6 @@ export const CONSULT = "/contact";
 // These sign-in pages stay on the current platform (see ROUTES.md in lurnable-com-replit).
 const SIGN_IN = [
   { href: "/student/login", label: "Student", note: "Your Programme & Instruments" },
-  { href: "/parent-portal/login", label: "Parent", note: "Your Child's Progress" },
   { href: "/academy/login", label: "Advisor", note: "LADI & Your Practice" },
 ];
 

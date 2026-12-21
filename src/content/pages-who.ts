@@ -195,14 +195,14 @@ export const WHO_PAGES: Page[] = [
     description: "Free training for career and education advisors in Lurnable's decision method. Earn the Lurnable Certified Advisor credential level by level, each signed off by a person, safeguarding first.",
     hero: { eyebrow: "For Advisors · LADI", title: "Advise with Evidence, Not Just Experience",
       lead: "The Lurnable Academy for Decision Intelligence (LADI) trains career and education advisors in the method we use with our own students. Learning and credentials are free.",
-      buttons: [{ label: "Start Learning", href: "/academy" }] },
+      buttons: [{ label: "Start Learning", href: "/academy/register" }] },
     blocks: [
       { k: "cards", eyebrow: "The Challenge", title: "What Advisors Tell Us", items: [
         { title: "Good Instincts, Hard to Explain", text: "You know a suggestion is right, but a parent asks why, and the answer is \"experience\"." },
         { title: "Every Student Starts From Scratch", text: "Without a shared method, each new student means rebuilding your approach." },
         { title: "Credentials That Prove Little", text: "Certificates bought, not earned, don't help families tell a strong advisor from a weak one." },
       ] },
-      { k: "steps", eyebrow: "The Academy", title: "How the Academy Works", tint: true, button: { label: "Start Learning", href: "/academy" }, items: [
+      { k: "steps", eyebrow: "The Academy", title: "How the Academy Works", tint: true, button: { label: "Start Learning", href: "/academy/register" }, items: [
         { title: "Learn the Method", text: "Short modules on Lurnable Decision Intelligence: how to gather evidence, weigh options and help a student decide." },
         { title: "Safeguarding From the Start", text: "Working closely with young people comes with duties. They're part of the Rookie level, not an add-on." },
         { title: "Show Your Work", text: "Assessments, supervised practice and case work, depending on the level." },
@@ -231,7 +231,7 @@ export const WHO_PAGES: Page[] = [
         ["How Do Families Know a Credential Is Real?", "They can check it on our verify page, using the details on the certificate."],
         ["Is There a Safeguarding Requirement?", "Yes. Safeguarding is part of the Rookie level, and working with under-18s needs the background checks the law requires where you work."],
       ] },
-      { k: "cta", title: "Learn the Method We Use Every Day", button: { label: "Start Learning", href: "/academy" }, secondary: { label: "Already Have a Credential? Check One", href: "/verify" } },
+      { k: "cta", title: "Learn the Method We Use Every Day", button: { label: "Start Learning", href: "/academy/register" }, secondary: { label: "Already Have a Credential? Check One", href: "/verify" } },
     ],
   },
 
