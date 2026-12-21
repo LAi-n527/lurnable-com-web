@@ -36,8 +36,7 @@ export type Block =
   | { k: "process"; eyebrow: string; title: string; intro?: string; items: Item[]; tint?: boolean; button?: Btn }
   | { k: "defs"; eyebrow: string; title: string; intro?: string; items: [string, string][]; tint?: boolean }
   | { k: "books"; eyebrow: string; title: string; items: { title: string; subtitle?: string; author: string; cover: string; href: string }[]; tint?: boolean }
-  | { k: "unilogos"; items: [string, string][] }
-  | { k: "unis"; eyebrow: string; title: string; intro?: string; items: { region: string; names: string[] }[]; foot?: string; tint?: boolean };
+  | { k: "unis"; logos?: [string, string][]; eyebrow: string; title: string; intro?: string; items: { region: string; names: string[] }[]; foot?: string; tint?: boolean };
 
 /** An anonymised engagement: client named by type only, never by name. */
 export type Case = { title: string; client: string; time: string; where: string; situation: string; approach: string; impact: string; tone?: Tone };

@@ -143,11 +143,10 @@ export const PROOF_PAGES: Page[] = [
       lead: "Our students go on to leading universities around the world. Along the way, some write books, publish research and build projects with real business potential. Every offer and every piece of work is their own.",
       buttons: [{ label: "Book a Free Consultation", href: "/contact" }] },
     blocks: [
-      { k: "unilogos", items: [
+      { k: "unis", logos: [
         ["imperial", "Imperial College London"], ["ucl", "UCL"], ["lse", "LSE"], ["kcl", "King's College London"], ["edinburgh", "University of Edinburgh"], ["warwick", "University of Warwick"],
         ["eth", "ETH Zurich"], ["sciencespo", "Sciences Po"], ["nus", "National University of Singapore"], ["hku", "University of Hong Kong"], ["melbourne", "University of Melbourne"], ["ashoka", "Ashoka University"],
-      ] },
-      { k: "unis", eyebrow: "Where They Get Offers", title: "Where Our Students Have Received Offers",
+      ], eyebrow: "Where They Get Offers", title: "Where Our Students Have Received Offers",
         intro: "We help students aim for leading universities, and they've received offers across the UK, Europe, India, Asia and Australasia. Highlights include multiple offers from Wageningen University & Research, ranked first in the world for agriculture & forestry (QS by Subject 2026), and a fully funded PhD offer from Victoria University of Wellington. This list leaves out Oxford & Cambridge.",
         foot: "Every offer was the student's own achievement. We guide the decision and the application; we never promise a place.",
         items: [
