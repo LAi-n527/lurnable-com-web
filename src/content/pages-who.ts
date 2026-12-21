@@ -13,16 +13,16 @@ const SIDES: Block = { k: "cards", eyebrow: "Every Side of the Decision", title:
   { title: "Between Countries", text: "Approvals, Recognition & the Bureaucracy of Cross-Border Partnerships.", icon: "globe", tone: "coral" },
 ] };
 
-/* DRAFT, founder to confirm which steps run today (see note below). */
+/* Checked against the lurnable-2027 code, 21 Dec 2026: country figures sync weekly (packages/data country_map);
+   anonymised cross-platform demand data and education-spend figures are not built yet, so not claimed. */
 const DATA_AI: Block = { k: "steps", eyebrow: "How We Use Data & AI", title: "How We Use Data & AI", tint: true,
-  intro: "Every recommendation rests on evidence from several sources. AI helps us gather and summarise it; an experienced consultant decides.", items: [
-  { title: "Demand From Real Decisions", text: "What students and families are weighing (subjects, careers, destinations) in aggregate and anonymised. No student's data is ever shared or sold." },
-  { title: "Public Data, Kept Current", text: "We track education policy, regulation and recognition rules, and how much each country spends on education and skills, from official sources." },
+  intro: "Every recommendation rests on evidence from several sources. Technology helps us gather and summarise it; an experienced consultant decides.", items: [
+  { title: "What Families Actually Weigh", text: "We advise students and families every week across the UK, India, the UAE and beyond, so we hear first-hand what drives their choices: cost, outcomes, safety and reputation." },
+  { title: "Country Figures, Refreshed Weekly", text: "Our platform refreshes economic and labour-market figures for every country each week from the World Bank, OECD and WIPO, including growth, graduate unemployment and research spending." },
   { title: "Our Own Data Since 2009", text: "Careers, courses, routes and institutions, built and checked by our team, including LIRA™, our institution ranking." },
-  { title: "AI Drafts, Consultants Decide", text: "AI scans markets and summarises regulation quickly. A consultant checks every finding and signs off every recommendation." },
+  { title: "AI Drafts, Consultants Decide", text: "AI helps us summarise research and draft findings faster. A consultant checks every finding and signs off every recommendation." },
   { title: "Twenty Years on the Ground", text: "Working relationships with awarding bodies, institutions, governments and embassies turn the analysis into approvals and partnerships." },
 ] };
-const DATA_AI_NOTE: Block = { k: "note", text: "Founder to confirm before launch: which of these steps run today and which are planned (especially aggregated demand data and automated public-data collection)." };
 
 /**
  * From the marketing agent's copy decks (docs/marketing/copy/lurnable-com, PR 411, 21 Dec 2026).
@@ -270,7 +270,7 @@ export const WHO_PAGES: Page[] = [
         { title: "New Schools & Colleges", text: "Planning how a new school, college or centre is set up in the UK or India.", icon: "school" },
         { title: "Programme Capability with Governments", text: "Working with government bodies and embassies to build education programmes that last.", icon: "shield" },
       ] },
-      SIDES, DATA_AI, DATA_AI_NOTE,
+      SIDES, DATA_AI,
       { k: "steps", eyebrow: "How It Runs", title: "How an Engagement Runs", items: [
         { title: "A First Conversation", text: "What you're trying to achieve and by when." },
         { title: "A Written Scope", text: "What we'll look at, what you'll receive and what it costs." },
@@ -307,7 +307,7 @@ export const WHO_PAGES: Page[] = [
         { title: "Building From Scratch", text: "Setting up a new UK education company: structure, approvals, partners and the team to run it.", icon: "building" },
         { title: "After the Deal", text: "Helping new owners settle the team, the programmes and the plan for growth.", icon: "up" },
       ] },
-      SIDES, { ...DATA_AI, tint: false } as Block, DATA_AI_NOTE,
+      SIDES, { ...DATA_AI, tint: false } as Block,
       { k: "bullets", eyebrow: "Proof", title: "What We've Done", tint: true, items: [
         "Set up a new UK education company for an investor in 2017–18, built its team, and supported its acquisition of a college.",
         "Built UK education companies from scratch.",
