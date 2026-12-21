@@ -25,7 +25,7 @@ export function Eyebrow({ children, dark, center }: { children: string; dark?: b
 export function Head({ eyebrow, title, lede, dark }: { eyebrow: string; title: string; lede?: string; dark?: boolean }) {
   return (
     <div className="head">
-      <Eyebrow dark={dark}>{eyebrow}</Eyebrow>
+      {eyebrow.trim().toLowerCase() !== title.trim().toLowerCase() && <Eyebrow dark={dark}>{eyebrow}</Eyebrow>}
       <h2>{formatTitle(title)}</h2>
       {lede && <p className="lede">{lede}</p>}
     </div>

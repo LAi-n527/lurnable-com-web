@@ -17,7 +17,9 @@ p { margin: 0; }
 
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 .section { padding: 72px 0; }
-.section.tint { background: var(--paper-tint); }
+/* Calm Pages: every section is white (founder, 21 Dec 2026). "tint" now only adds a hairline so stacked sections still read as separate. */
+.section.tint { background: #fff; border-top: 1.5px solid var(--line); border-bottom: 1.5px solid var(--line); }
+.section.tint + .section.tint { border-top: 0; }
 .stack { display: flex; flex-direction: column; gap: 32px; }
 .head { display: flex; flex-direction: column; gap: 12px; max-width: 760px; }
 .lede { font-size: var(--fs-lead); color: var(--ink-soft); max-width: 60ch; }
