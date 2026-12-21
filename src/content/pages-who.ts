@@ -11,7 +11,7 @@ export const WHO_PAGES: Page[] = [
   // Families. Not shown until confirmed: "Your Own Sign-In" card (deck §5).
   {
     path: "families", crumb: "Families", metaTitle: "Advisory for Families: Polymaths, UCP & UEP",
-    description: "Personal advisory for families with children aged 12 to 21. Make subject, course, university and career choices with evidence and an advisor alongside.",
+    description: "Personal advisory for families with children from age 12. Make subject, course, university and career choices with evidence and an advisor alongside.",
     hero: { eyebrow: "For Families", title: "Help Your Child Choose a Future That Fits",
       lead: "Subjects at 14, a course at 17, a career after that. We sit alongside your child for each of these choices, so they decide with evidence and you can support them without having to know every answer.",
       buttons: [BOOK],
@@ -41,6 +41,7 @@ export const WHO_PAGES: Page[] = [
         { title: "Written Next Steps", text: "After sessions, a short note of what was covered and what your child is doing next.", icon: "notes" },
         { title: "Your Child Reflects First", text: "Your child gives their own view before parents are asked for theirs, so the decision stays theirs.", icon: "person" },
         { title: "Private Where It Should Be", text: "Results from our assessment instruments are seen by your child's advisor, not shared widely.", icon: "lock" },
+        { title: "Your Own Parent Sign-In", text: "See what your child chooses to share, their session notes and reports, and reply.", icon: "family", href: "/parent-portal/login", link: "Parent Sign In" },
         { title: "No Surprises on Fees", text: "Everything you pay is set out in your Proposal & Invoice before you agree to it.", icon: "tag" },
         { title: "No Commissions, Ever", text: "We take no commissions or referral fees from universities. The only person we work for is your child.", icon: "noFee", tone: "coral" },
         { title: "Safeguarding First", text: "Trained advisors, safe online sessions and a clear way to raise any concern.", icon: "shield", href: "/safeguarding", link: "Our Safeguarding" },
@@ -188,10 +189,10 @@ export const WHO_PAGES: Page[] = [
     ],
   },
 
-  // Advisors (LADI). Stage names left out until the founder confirms them.
+  // Advisors (LADI). Level names follow lurnable.ai (docs/product/ladi-offering.md): Rookie, Pro, Elite, Hall of Fame.
   {
     path: "ladi", crumb: "Advisors", metaTitle: "LADI: Lurnable Academy for Decision Intelligence",
-    description: "Free training for career and education advisors in Lurnable's decision method. Earn credentials in stages, each signed off by a person, safeguarding first.",
+    description: "Free training for career and education advisors in Lurnable's decision method. Earn the Lurnable Certified Advisor credential level by level, each signed off by a person, safeguarding first.",
     hero: { eyebrow: "For Advisors · LADI", title: "Advise with Evidence, Not Just Experience",
       lead: "The Lurnable Academy for Decision Intelligence (LADI) trains career and education advisors in the method we use with our own students. Learning and credentials are free.",
       buttons: [{ label: "Start Learning", href: "/academy" }] },
@@ -203,10 +204,16 @@ export const WHO_PAGES: Page[] = [
       ] },
       { k: "steps", eyebrow: "The Academy", title: "How the Academy Works", tint: true, button: { label: "Start Learning", href: "/academy" }, items: [
         { title: "Learn the Method", text: "Short modules on Lurnable Decision Intelligence: how to gather evidence, weigh options and help a student decide." },
-        { title: "Safeguarding From the Start", text: "Working closely with young people comes with duties. They're part of the first stage, not an add-on." },
-        { title: "Show Your Work", text: "Assessments, supervised practice and case work, depending on the stage." },
+        { title: "Safeguarding From the Start", text: "Working closely with young people comes with duties. They're part of the Rookie level, not an add-on." },
+        { title: "Show Your Work", text: "Assessments, supervised practice and case work, depending on the level." },
         { title: "A Person Signs It Off", text: "No credential is issued automatically; someone on our academy team reviews each one." },
         { title: "Families Can Check", text: "Every credential can be checked on our verify page." },
+      ] },
+      { k: "cards", eyebrow: "Lurnable Certified Advisor", title: "Four Levels, Each Signed Off by a Person", min: 220, items: [
+        { title: "Rookie", text: "Work With Students Inside a Practice Run by a Pro", tone: "lime" },
+        { title: "Pro", text: "Open Your Own Practice", tone: "gold" },
+        { title: "Elite", text: "Supervise Other Advisors", tone: "coral" },
+        { title: "Hall of Fame", text: "By Application: Faculty & Method Contributions", tone: "indigo" },
       ] },
       { k: "cards", eyebrow: "Who It's For", title: "Who It's For", style: "icon", items: [
         { title: "Independent Advisors", text: "Add a method families can follow and a credential they can check.", icon: "advisor" },
@@ -219,10 +226,10 @@ export const WHO_PAGES: Page[] = [
       ] },
       { k: "faq", title: "Questions Advisors Ask", items: [
         ["What Does It Cost?", "Learning and credentials are free."],
-        ["Do I Need a Qualification to Start?", "No. Each stage sets out what you need to show before you move on."],
-        ["Can I Run My Own Practice with Lurnable?", "That's where we're heading. Tell us you're interested and we'll keep you updated."],
+        ["Do I Need a Qualification to Start?", "No. Each level sets out what you need to show before you move on."],
+        ["Can I Run My Own Practice with Lurnable?", "That's what the Pro level is for. Tell us you're interested and we'll keep you updated."],
         ["How Do Families Know a Credential Is Real?", "They can check it on our verify page, using the details on the certificate."],
-        ["Is There a Safeguarding Requirement?", "Yes. Safeguarding is part of the first stage, and working with under-18s needs more checks."],
+        ["Is There a Safeguarding Requirement?", "Yes. Safeguarding is part of the Rookie level, and working with under-18s needs the background checks the law requires where you work."],
       ] },
       { k: "cta", title: "Learn the Method We Use Every Day", button: { label: "Start Learning", href: "/academy" }, secondary: { label: "Already Have a Credential? Check One", href: "/verify" } },
     ],
@@ -275,9 +282,9 @@ export const WHO_PAGES: Page[] = [
     ],
   },
 
-  // How We Use AI: held until the founder confirms (deck note, blocking). Built, not linked, not indexed.
+  // How We Use AI: founder approved 21 Dec 2026, without naming providers or internal processes.
   {
-    path: "how-we-use-ai", crumb: "How We Use AI", noindex: true, metaTitle: "How We Use AI: Atri & Our Safeguards",
+    path: "how-we-use-ai", crumb: "How We Use AI", metaTitle: "How We Use AI: Atri & Our Safeguards",
     description: "How Lurnable uses AI with young people: Atri drafts and a person approves, names are removed before AI sees anything, and safeguarding always comes first.",
     hero: { eyebrow: "Trust", title: "How We Use AI, in Plain Words",
       lead: "AI helps us do careful work for more young people. These are the rules we hold ourselves to, written so a parent, a student or a school leader can check them.",
@@ -291,12 +298,12 @@ export const WHO_PAGES: Page[] = [
       { k: "steps", eyebrow: "Our Rules", title: "Our Rules", tint: true, items: [
         { title: "A Person Approves", text: "Atri's suggestions about a student reach the student or their parents only after an advisor or counsellor has approved them." },
         { title: "Atri Always Says It's an AI", text: "It never pretends to be a person and never uses pressure." },
-        { title: "Names Come Out First", text: "Before anything is sent to an AI provider, names, emails, phone numbers and links are removed. School names and support needs are never sent." },
-        { title: "No Training on Your Child", text: "We use OpenAI and Anthropic through their business services, which both state are not used to train their models by default. Using approved work to improve Atri would need consent, and a parent's for under-18s." },
+        { title: "Personal Details Come Out First", text: "Before anything is sent to an AI service, personal details are removed, so no one can be identified." },
+        { title: "No Training on Your Child", text: "We use AI through business services that don't train their models on our data. Using approved work to improve Atri would need consent, and a parent's for under-18s." },
         { title: "Facts From Sources", text: "When Atri states a fact, it comes from our data or an official source, with the source and date." },
         { title: "No Work Written for Students", text: "Atri doesn't write essays, statements or assessed work." },
         { title: "No Promises", text: "Atri never promises a place, a grade or a job." },
-        { title: "A Record of Every Draft", text: "We keep which AI wrote a draft, what a person changed and why." },
+        { title: "A Record of Every Draft", text: "We keep a record of what AI drafted and what a person changed." },
       ] },
       { k: "text", eyebrow: "Safeguarding", title: "Safeguarding Comes First", text: "Every message to Atri is checked for risk before any reply. If something suggests a young person may be at risk, Atri gives a fixed, carefully written response (never one made up on the spot), and the safeguarding contacts are alerted." },
       { k: "cards", eyebrow: "Privacy", title: "Who Sees What", style: "icon", min: 240, tint: true, items: [
@@ -306,7 +313,7 @@ export const WHO_PAGES: Page[] = [
         { title: "Voice", text: "Available from age 13 only. Audio is turned into text and not kept.", icon: "mic" },
       ] },
       { k: "faq", title: "Questions About AI", items: [
-        ["Which AI Do You Use?", "Models from OpenAI and Anthropic, chosen for each task. Neither receives your child's name."],
+        ["Which AI Do You Use?", "Leading AI models, used through business services. None of them receives your child's name."],
         ["Can I See What Atri Drafted About My Child?", "You'll see what your child's advisor approved and shares with you. Ask us if you'd like to know more."],
         ["Can My Child Use Atri Without an Adult Involved?", "Students can chat with Atri, but suggestions about their choices go through an advisor or counsellor first, and safeguarding checks run on every message."],
         ["Does AI Choose My Child's Career?", "No. It helps organise the evidence. Your child makes the choice, with an advisor."],
@@ -316,7 +323,7 @@ export const WHO_PAGES: Page[] = [
     ],
   },
 
-  // Safeguarding (general wording; founder to confirm each point is true for every advisor).
+  // Safeguarding: aligned with the lurnable.ai Code of Conduct (docs/ladi/code-of-conduct.md), 21 Dec 2026.
   {
     path: "safeguarding", crumb: "Safeguarding", metaTitle: "Safeguarding at Lurnable",
     description: "How Lurnable keeps young people safe: a Designated Safeguarding Lead, trained advisors, safe online sessions, and a clear way to raise a concern.",
@@ -326,16 +333,16 @@ export const WHO_PAGES: Page[] = [
     blocks: [
       { k: "cards", eyebrow: "Our Commitments", title: "How We Protect Every Student", style: "icon", min: 240, items: [
         { title: "A Designated Safeguarding Lead", text: "Our Designated Safeguarding Lead oversees every concern and reviews this policy every year. Contact info@lurnable.com.", icon: "shield" },
-        { title: "Trained & Checked Advisors", text: "Everyone who works with students completes safeguarding training. Where the law allows, they also have a criminal record check: a DBS check in the UK, or the local equivalent elsewhere.", icon: "person" },
+        { title: "Trained & Checked Advisors", text: "Everyone who works with students completes safeguarding training and keeps the background check the law requires where they work, such as a DBS check in the UK, in date. Families can ask to see it.", icon: "person" },
         { title: "Safe Online Sessions", text: "Sessions take place on our platform or an approved video service, never through personal social media or private numbers.", icon: "screen" },
         { title: "Consent & Privacy", text: "For students under 18, a parent or guardian agrees before we start. Personal data is handled under UK GDPR and the Data Protection Act 2018.", icon: "lock" },
       ] },
       { k: "steps", eyebrow: "Code of Conduct", title: "The Standards Every Advisor Follows", tint: true, items: [
         { title: "Professional Boundaries", text: "Advisors keep every conversation focused on the student’s education and career decisions." },
-        { title: "Parents Kept Informed", text: "Families of students under 18 receive notes on progress after sessions." },
+        { title: "Parents Kept Informed", text: "A parent knows when and where every session with an under-18 takes place, and receives notes on progress afterwards." },
         { title: "Agreed Channels Only", text: "All contact happens through Lurnable’s platform or approved channels, never in private." },
         { title: "Records Kept Securely", text: "Notes and concerns are recorded, stored securely and seen only by those who need them." },
-        { title: "Concerns Always Passed On", text: "If a student shares something worrying, the advisor must pass it to the Safeguarding Lead. It is never kept secret." },
+        { title: "Concerns Always Passed On", text: "Advisors never promise to keep a secret. If a student shares something worrying, the advisor records their words and passes it to the Safeguarding Lead the same day." },
       ] },
       { k: "steps", id: "concern", eyebrow: "Raise a Concern", title: "If You’re Worried About a Student", items: [
         { title: "Tell Us", text: "Email info@lurnable.com with “Safeguarding” in the subject line, or tell your advisor." },

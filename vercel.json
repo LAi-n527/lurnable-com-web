@@ -32,6 +32,21 @@
       "source": "/adult-programme",
       "destination": "/advisory",
       "permanent": true
+    },
+    {
+      "source": "/library/how-prism-works",
+      "destination": "/decision-intelligence",
+      "permanent": true
+    },
+    {
+      "source": "/library/lira-scoring-university-fit",
+      "destination": "/decision-intelligence",
+      "permanent": true
+    },
+    {
+      "source": "/library/cdi-certification-what-it-means",
+      "destination": "/ladi",
+      "permanent": true
     }
   ]
 }
