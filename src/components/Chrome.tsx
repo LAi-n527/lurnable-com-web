@@ -1,13 +1,19 @@
 import Link from "next/link";
 import { Icon } from "./Icon";
 import { BackToTop } from "./BackToTop";
+import { ext } from "@/lib/ext";
 
+// Header: who it's for, then the main action. Technology and About live in the footer.
 const NAV = [
   { href: "/advisory", label: "Advisory" },
-  { href: "/technology", label: "Technology" },
-  { href: "/about", label: "About" },
-  { href: "/schools-colleges", label: "For Schools" },
-];
+  { label: "For Institutions", items: [
+    { href: "/schools-colleges", label: "Schools & Colleges" },
+    { href: "/universities", label: "Universities" },
+    { href: "/governments-investors", label: "Governments & Investors" },
+  ] },
+  { href: "/families", label: "For Parents" },
+  { href: "/students", label: "For Students" },
+] as const;
 
 export const CONSULT = "/contact";
 
@@ -24,7 +30,12 @@ export function SiteHeader({ current }: { current?: string }) {
       <div className="wrap bar">
         <Link href="/" className="brand"><img src="/brand/lurnable-mark.svg" alt="" width={34} height={34} />Lurnable</Link>
         <nav className="nav" aria-label="Main">
-          {NAV.map((n) => (
+          {NAV.map((n) => "items" in n ? (
+            <div key={n.label} className="nav-group">
+              <button type="button" className="link" aria-haspopup="true">{n.label} <Icon name="chevron-down" /></button>
+              <div className="nav-menu">{n.items.map((i) => <Link key={i.href} href={i.href} aria-current={current === i.href ? "page" : undefined}>{i.label}</Link>)}</div>
+            </div>
+          ) : (
             <Link key={n.href} href={n.href} className="link" aria-current={current === n.href ? "page" : undefined}>{n.label}</Link>
           ))}
           <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
@@ -32,7 +43,9 @@ export function SiteHeader({ current }: { current?: string }) {
         <details className="mobile-menu">
           <summary className="menu-toggle" aria-label="Open menu"><Icon name="menu" /></summary>
           <div className="menu-panel">
-            {NAV.map((n) => <Link key={n.href} href={n.href}>{n.label}</Link>)}
+            {NAV.map((n) => "items" in n ? (
+              <div key={n.label} className="menu-group"><p className="menu-label">{n.label}</p>{n.items.map((i) => <Link key={i.href} href={i.href}>{i.label}</Link>)}</div>
+            ) : <Link key={n.href} href={n.href}>{n.label}</Link>)}
             <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
           </div>
         </details>
@@ -48,12 +61,24 @@ const SITES = [
   { href: "https://linkuble.com", label: "Linkuble" },
   { href: "https://skilluble.com", label: "Skilluble" },
 ];
+
+const COLUMNS = [
+  { title: "Programmes", links: [
+    { href: "/advisory", label: "Advisory" }, { href: "/polymaths", label: "Polymaths" }, { href: "/ucp", label: "UCP" },
+    { href: "/uep", label: "UEP" }, { href: "/student-outcomes", label: "Student Outcomes" },
+  ] },
+  { title: "Who We Help", links: [
+    { href: "/families", label: "Parents" }, { href: "/students", label: "Students" }, { href: "/schools-colleges", label: "Schools & Colleges" },
+    { href: "/universities", label: "Universities" }, { href: "/ladi", label: "Advisors" }, { href: "/governments-investors", label: "Governments & Investors" },
+  ] },
+  { title: "Lurnable", links: [
+    { href: "/about", label: "About" }, { href: "/technology", label: "Technology" }, { href: "/decision-intelligence", label: "Decision Intelligence" },
+    { href: "/library", label: "Decision Library" }, { href: "/our-work", label: "Our Work" }, { href: "/contact", label: "Contact" },
+  ] },
+  { title: "Our Platforms", links: SITES },
+];
+
 const LEGAL = [
-  { href: "/decision-intelligence", label: "Decision Intelligence" },
-  { href: "/library", label: "Decision Library" },
-  { href: "/our-work", label: "Our Work" },
-  { href: "/student-outcomes", label: "Student Outcomes" },
-  { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },
   { href: "/cookies", label: "Cookies" },
@@ -63,19 +88,24 @@ const LEGAL = [
 export function SiteFooter() {
   return (
     <footer className="site-footer">
-      <div className="wrap" style={{ padding: "40px 20px 32px", display: "flex", flexDirection: "column", gap: 20 }}>
-        <div className="rowx">
-          <div style={{ display: "flex", flexDirection: "column", gap: 6, maxWidth: "40ch" }}>
+      <div className="wrap foot">
+        <div className="foot-top">
+          <div className="foot-brand">
             <span className="brand"><img src="/brand/lurnable-mark.svg" alt="" width={30} height={30} />Lurnable</span>
             <span>Decision Intelligence for Education &amp; Careers</span>
+            <div className="foot-signin">
+              <span>Sign In</span>
+              <nav aria-label="Sign in">{SIGN_IN.map((s) => <a key={s.href} href={s.href} className="btn btn-ghost-light">{s.label}</a>)}</nav>
+            </div>
           </div>
-          <nav className="links" aria-label="Our platforms">{SITES.map((s) => <a key={s.href} href={s.href}>{s.label}</a>)}</nav>
+          {COLUMNS.map((c) => (
+            <nav key={c.title} className="foot-col" aria-label={c.title}>
+              <p>{c.title}</p>
+              <ul>{c.links.map((l) => <li key={l.href}>{/^https?:/.test(l.href) ? <a href={l.href} {...ext(l.href)}>{l.label}</a> : <Link href={l.href}>{l.label}</Link>}</li>)}</ul>
+            </nav>
+          ))}
         </div>
-        <div className="foot-signin">
-          <span>Sign In</span>
-          <nav aria-label="Sign in">{SIGN_IN.map((s) => <a key={s.href} href={s.href} className="btn btn-ghost-light">{s.label}</a>)}</nav>
-        </div>
-        <div className="rowx legal">
+        <div className="foot-legal">
           <span>© {new Date().getFullYear()} Lurnable Ltd · On the UK Register of Learning Providers, UKPRN 10089493</span>
           <nav className="links" aria-label="Legal">{LEGAL.map((s) => <Link key={s.href} href={s.href}>{s.label}</Link>)}</nav>
         </div>

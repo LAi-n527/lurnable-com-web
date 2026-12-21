@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ext } from "@/lib/ext";
 import { Fragment } from "react";
 import { Hero as HeroBlock, Glance, Head, Section, Showcase, LogoGrid, Card, IconBadge, Cta, Eyebrow, Chip, Faq, type Tone } from "./Blocks";
 import { Tick } from "./Icon";
@@ -15,7 +16,7 @@ const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
 
 function A({ b, cls }: { b: Btn; cls?: string }) {
   const className = cls ?? `btn ${b.kind === "ghost" ? "btn-ghost-dark" : b.kind === "ink" ? "btn-ink" : "btn-lime"}`;
-  return isExternal(b.href) ? <a href={b.href} className={className}>{t(b.label)}</a> : <Link href={b.href} className={className}>{t(b.label)}</Link>;
+  return isExternal(b.href) ? <a href={b.href} className={className} {...ext(b.href)}>{t(b.label)}</a> : <Link href={b.href} className={className}>{t(b.label)}</Link>;
 }
 
 function HeroView({ h }: { h: Hero }) {
@@ -45,7 +46,7 @@ function ItemCard({ it, i, style }: { it: Item; i: number; style: "top" | "icon"
   );
   const cls = `card${style === "top" ? ` top-${tone}` : ""}`;
   if (!it.href) return <div className={cls}>{body}</div>;
-  return isExternal(it.href) ? <a href={it.href} className={cls}>{body}</a> : <Link href={it.href} className={cls}>{body}</Link>;
+  return isExternal(it.href) ? <a href={it.href} className={cls} {...ext(it.href)}>{body}</a> : <Link href={it.href} className={cls}>{body}</Link>;
 }
 
 function BlockView({ b }: { b: Block }) {
@@ -185,7 +186,7 @@ function BlockView({ b }: { b: Block }) {
               { href: "https://linkuble.com", bg: "#fbeee6", c: "#b23f14", img: "linkuble", h: 30, d: "Scholarships & Funding You Can Actually Apply For" },
               { href: "https://skilluble.com", bg: "var(--lime-tint)", c: "#161e3d", img: "skilluble", h: 36, d: "Learning Around School, at Home" },
             ].map((p) => (
-              <a key={p.href} href={p.href} className="platform" style={{ background: p.bg }}>
+              <a key={p.href} href={p.href} className="platform" style={{ background: p.bg }} {...ext(p.href)}>
                 <span className="ptop">
                   {p.img ? <img src={`/logos/${p.img}.png`} alt={p.img[0].toUpperCase() + p.img.slice(1)} style={{ height: p.h, width: "auto", maxWidth: "78%" }} />
                     : <span style={{ display: "inline-flex", alignItems: "center", gap: 10 }}><img src="/brand/lurnable-mark.svg" alt="" width={40} height={40} style={{ borderRadius: 11 }} /><b style={{ font: "800 21px var(--font-body)", color: p.c }}>{p.name}</b></span>}
@@ -369,7 +370,7 @@ function BlockView({ b }: { b: Block }) {
         <Section tint={b.tint}>
           <Head eyebrow={b.eyebrow} title={b.title} />
           <div className="books">{b.items.map((bk) => (
-            <a key={bk.title} className="book" href={bk.href} rel="noopener noreferrer">
+            <a key={bk.title} className="book" href={bk.href} {...ext(bk.href)}>
               <img src={bk.cover} alt={`Cover of ${bk.title} by ${bk.author}`} width={150} height={230} loading="lazy" />
               <div><h3>{t(bk.title)}</h3>{bk.subtitle && <p className="sub">{t(bk.subtitle)}</p>}<p className="by">By {bk.author}</p><span className="more">See It on Amazon →</span></div>
             </a>

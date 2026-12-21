@@ -241,6 +241,11 @@ export const WHO_PAGES: Page[] = [
         { title: "Facts Go Out of Date", text: "Entry requirements, routes and costs change every year, in every country." },
         { title: "AI Can Sound Sure & Be Wrong", text: "A fluent answer isn't the same as a checked one, especially for a 15-year-old." },
       ] },
+      { k: "cards", eyebrow: "Where You'll Find It", title: "Where You'll Find It", items: [
+        { title: "Students & Families · lurnable.app", text: "Careers, college selectors and calculators for anyone.", href: "https://lurnable.app", link: "Visit lurnable.app", tone: "lime" },
+        { title: "Institutions · lurnable.ai", text: "The full platform, set up for your students and staff.", href: "https://lurnable.ai", link: "Visit lurnable.ai", tone: "indigo" },
+        { title: "Personal Advisory · lurnable.com", text: "Polymaths, UCP and UEP students use it with their advisor.", href: "/advisory", link: "Our Programmes", tone: "coral" },
+      ] },
       { k: "cards", eyebrow: "What Powers Lurnable", title: "What Powers Lurnable", style: "icon", tint: true, min: 260, button: { label: "See It on lurnable.ai", href: "https://lurnable.ai" }, items: [
         { title: "Lurnable Decision Intelligence (LDI)", text: "Our method for big education and career choices, covering PRISM™, Career Decision Fit™, LIRA™, DECIDE™ and 3-P.", icon: "eye" },
         { title: "Atri", text: "Our AI coach. Atri drafts, nudges and explains; a person approves what matters.", icon: "ai" },
@@ -260,11 +265,6 @@ export const WHO_PAGES: Page[] = [
       { k: "showcase", eyebrow: "On lurnable.ai", title: "Every Big Decision, Read From What They Do", screen: "decide", alt: "A student’s Decisions page in Lurnable",
         body: "Lurnable starts the big decision of each stage, then shows where a student is leaning as they explore, with the school deadline in view.",
         ticks: ["Where They’re Leaning, Across Every Route", "A Person Approves What Matters", "Nothing Decides for Them"] },
-      { k: "cards", eyebrow: "Where You'll Find It", title: "Where You'll Find It", items: [
-        { title: "Free Tools", text: "Careers, college selectors and calculators for anyone.", href: "https://lurnable.app", link: "lurnable.app" },
-        { title: "Schools & Colleges", text: "The full platform, set up for your students and staff.", href: "https://lurnable.ai", link: "lurnable.ai" },
-        { title: "Our Programmes", text: "Polymaths, UCP and UEP students use it with their advisor.", href: "/advisory", link: "Our Programmes" },
-      ] },
       { k: "faq", title: "Questions About Our Technology", items: [
         ["Is Atri Just a Chatbot?", "No. Atri works inside our own method and data, and a person approves what reaches a student."],
         ["How Do Your Frameworks Work?", "We publish what each one is for. How they score stays ours, so it can't be gamed or copied."],
