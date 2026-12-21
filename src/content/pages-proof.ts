@@ -154,7 +154,7 @@ export const PROOF_PAGES: Page[] = [
         ] },
       { k: "cards", eyebrow: "Published Authors", title: "Books Written by Our Students", tint: true, min: 300, items: [
         { title: "Planet Over Profits", chip: "Mrinali Niranjan", text: "A young reader's introduction to business, economics and sustainable innovation, published in November 2025.", href: "https://amzn.eu/d/0e3cpTj6", link: "See It on Amazon", tone: "lime" },
-        { title: "Lohith Kiruba's Book", chip: "Lohith Kiruba", text: "Published & Available on Amazon.", href: "https://a.co/d/05ofGLMY", link: "See It on Amazon", tone: "indigo" },
+        { title: "From Mystery to Medicine", chip: "Lohith Kiruba", text: "Published & Available on Amazon.", href: "https://a.co/d/05ofGLMY", link: "See It on Amazon", tone: "indigo" },
       ] },
       { k: "cards", eyebrow: "Beyond the Classroom", title: "Research, Projects & Ventures", style: "icon", min: 260, items: [
         { title: "Research Papers", text: "Students take a question they care about and see it through to a written, published paper.", icon: "notes", tone: "indigo" },
