@@ -11,6 +11,13 @@ const NAV = [
 
 export const CONSULT = "/contact";
 
+// These sign-in pages stay on the current platform (see ROUTES.md in lurnable-com-replit).
+const SIGN_IN = [
+  { href: "/student/login", label: "Student", note: "Your Programme & Instruments" },
+  { href: "/parent-portal/login", label: "Parent", note: "Your Child's Progress" },
+  { href: "/academy/login", label: "Advisor", note: "LADI & Your Practice" },
+];
+
 export function SiteHeader({ current }: { current?: string }) {
   return (
     <header className="site-header">
@@ -20,12 +27,20 @@ export function SiteHeader({ current }: { current?: string }) {
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} className="link" aria-current={current === n.href ? "page" : undefined}>{n.label}</Link>
           ))}
+          <details className="signin">
+            <summary className="link">Sign In <Icon name="chevron-down" /></summary>
+            <div className="signin-panel">
+              {SIGN_IN.map((s) => <a key={s.href} href={s.href}><strong>{s.label}</strong><span>{s.note}</span></a>)}
+            </div>
+          </details>
           <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
         </nav>
         <details className="mobile-menu">
           <summary className="menu-toggle" aria-label="Open menu"><Icon name="menu" /></summary>
           <div className="menu-panel">
             {NAV.map((n) => <Link key={n.href} href={n.href}>{n.label}</Link>)}
+            <p className="menu-label">Sign In</p>
+            <div className="menu-signin">{SIGN_IN.map((s) => <a key={s.href} href={s.href}>{s.label}</a>)}</div>
             <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
           </div>
         </details>

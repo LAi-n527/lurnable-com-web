@@ -15,6 +15,7 @@ const PATHS = {
   up: <path d="M12 19V5M5 12l7-7 7 7" />,
   check: <path d="M5 12l4 4 10-10" />,
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
+  "chevron-down": <path d="M6 9l6 6 6-6" />,
   ai: <><rect x="5" y="7" width="14" height="11" rx="3" /><path d="M12 3v4M9 12h.01M15 12h.01" /></>,
   mic: <><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></>,
   briefcase: <><rect x="3" y="7" width="18" height="13" rx="2" /><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" /></>,
