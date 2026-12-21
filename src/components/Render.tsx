@@ -364,6 +364,16 @@ function BlockView({ b }: { b: Block }) {
           {b.button && <div className="btns"><A b={b.button} /></div>}
         </Section>
       );
+    case "unilogos":
+      return (
+        <section className="section unilogos-band" aria-label="Some of the universities our students have received offers from">
+          <div className="wrap">
+            <ul className="unilogos">{b.items.map(([file, name]) => (
+              <li key={file}><img src={`/unis/${file}.png`} alt={name} loading="lazy" /></li>
+            ))}</ul>
+          </div>
+        </section>
+      );
     case "books":
       return (
         <Section tint={b.tint}>
