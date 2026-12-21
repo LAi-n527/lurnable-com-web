@@ -335,15 +335,9 @@ h1, h2, .hero h1 { text-wrap: balance; }
 @media (max-width: 900px) { .unilogos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .unilogos li { height: 80px; padding: 10px; } .unilogos img { max-height: 52px; } }
 
-/* Header sign-in chooser */
-.signin { position: relative; }
-.signin > summary { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 10px; color: #fff; font-weight: 600; cursor: pointer; list-style: none; }
-.signin > summary::-webkit-details-marker { display: none; }
-.signin > summary svg { width: 16px; height: 16px; }
-.signin-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; width: 260px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 12px 32px rgba(20, 16, 60, .18); padding: 6px; display: flex; flex-direction: column; }
-.signin-panel a { display: flex; flex-direction: column; gap: 2px; min-height: 48px; justify-content: center; padding: 8px 12px; border-radius: 10px; color: var(--ink); text-decoration: none; }
-.signin-panel a:hover, .signin-panel a:focus-visible { background: var(--tint, #f4f3fb); }
-.signin-panel span { font-size: .85rem; color: var(--muted, #5b5a72); }
-.menu-label { margin: 10px 0 0; color: #b9b6d6; font-size: .85rem; font-weight: 600; }
-.menu-signin { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.menu-signin a { justify-content: center; border: 1.5px solid var(--ink-soft); border-radius: 10px; }
+/* Footer sign-in buttons */
+.foot-signin { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+.foot-signin > span { color: var(--lavender); font-weight: 600; }
+.foot-signin nav { display: flex; flex-wrap: wrap; gap: 10px; }
+.site-footer .btn-ghost-light { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; min-width: 104px; padding: 0 16px; border: 1.5px solid var(--ink-soft); border-radius: 10px; color: #fff; font-weight: 600; text-decoration: none; }
+.site-footer .btn-ghost-light:hover, .site-footer .btn-ghost-light:focus-visible { border-color: var(--lime); color: var(--lime); }
