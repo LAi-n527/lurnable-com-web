@@ -13,7 +13,7 @@ const NAV = [
     { href: "/universities", label: "Universities" },
     { href: "/governments-investors", label: "Governments & Investors" },
   ] },
-  { href: "/families", label: "Parents", pre: true },
+  { href: "/families", label: "Families", pre: true },
   { href: "/students", label: "Students", pre: true },
 ] as const;
 
@@ -69,7 +69,7 @@ const COLUMNS = [
     { href: "/uep", label: "UEP" }, { href: "/student-outcomes", label: "Student Outcomes" },
   ] },
   { title: "Who We Help", links: [
-    { href: "/families", label: "Parents" }, { href: "/students", label: "Students" }, { href: "/schools-colleges", label: "Schools & Colleges" },
+    { href: "/families", label: "Families" }, { href: "/students", label: "Students" }, { href: "/schools-colleges", label: "Schools & Colleges" },
     { href: "/universities", label: "Universities" }, { href: "/ladi", label: "Advisors" }, { href: "/governments-investors", label: "Governments & Investors" },
   ] },
   { title: "Lurnable", links: [

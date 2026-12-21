@@ -7,7 +7,8 @@ import { SUPPORTED, ORGS } from "@/content/site";
 import { title as t } from "@/lib/text";
 
 /** Short card descriptions in Title Case (founder, 21 Dec 2026); longer, multi-sentence ones stay as sentences. */
-const d = (x: string) => (x.split(/\s+/).length <= 14 && !/[.!?]\s+\S/.test(x.trim()) ? t(x) : x);
+// Card descriptions: Title Case (founder rule, 21 Dec 2026) for anything up to 22 words; longer policy text stays as sentences.
+const d = (x: string) => (x.split(/\s+/).length <= 22 ? t(x.replace(/,\s+and\s+/g, " and ")) : x);
 import type { Block, Btn, Hero, Item, Page } from "@/content/types";
 
 const TONES: Tone[] = ["indigo", "gold", "coral", "lime"];
