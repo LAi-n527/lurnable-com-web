@@ -27,20 +27,12 @@ export function SiteHeader({ current }: { current?: string }) {
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} className="link" aria-current={current === n.href ? "page" : undefined}>{n.label}</Link>
           ))}
-          <details className="signin">
-            <summary className="link">Sign In <Icon name="chevron-down" /></summary>
-            <div className="signin-panel">
-              {SIGN_IN.map((s) => <a key={s.href} href={s.href}><strong>{s.label}</strong><span>{s.note}</span></a>)}
-            </div>
-          </details>
           <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
         </nav>
         <details className="mobile-menu">
           <summary className="menu-toggle" aria-label="Open menu"><Icon name="menu" /></summary>
           <div className="menu-panel">
             {NAV.map((n) => <Link key={n.href} href={n.href}>{n.label}</Link>)}
-            <p className="menu-label">Sign In</p>
-            <div className="menu-signin">{SIGN_IN.map((s) => <a key={s.href} href={s.href}>{s.label}</a>)}</div>
             <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
           </div>
         </details>
@@ -77,6 +69,10 @@ export function SiteFooter() {
             <span>Decision Intelligence for Education &amp; Careers</span>
           </div>
           <nav className="links" aria-label="Our platforms">{SITES.map((s) => <a key={s.href} href={s.href}>{s.label}</a>)}</nav>
+        </div>
+        <div className="foot-signin">
+          <span>Sign In</span>
+          <nav aria-label="Sign in">{SIGN_IN.map((s) => <a key={s.href} href={s.href} className="btn btn-ghost-light">{s.label}</a>)}</nav>
         </div>
         <div className="rowx legal">
           <span>© {new Date().getFullYear()} Lurnable Ltd · On the UK Register of Learning Providers, UKPRN 10089493</span>
