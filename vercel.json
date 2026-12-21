@@ -27,6 +27,11 @@
       "source": "/intellectual-property",
       "destination": "/terms#intellectual-property",
       "permanent": true
+    },
+    {
+      "source": "/adult-programme",
+      "destination": "/advisory",
+      "permanent": true
     }
   ]
 }

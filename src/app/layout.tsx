@@ -3,6 +3,7 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/figtree";
 import "./tokens.css";
 import "./site.css";
+import { Consent } from "@/components/Consent";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.lurnable.com"),
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body id="top">
         <a className="skip" href="#main">Skip to Content</a>
         {children}
+        <Consent />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_LD) }} />
       </body>
     </html>

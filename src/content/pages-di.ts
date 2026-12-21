@@ -971,6 +971,32 @@ export const DI_PAGES: Page[] = [
         "tint": true
       },
       {
+        "k": "cards",
+        "eyebrow": "Working With Universities",
+        "title": "Ways to Work With Us",
+        "items": [
+          {
+            "title": "For Your Own Students",
+            "text": "Placements, Mentoring & Outcomes on lurnable.ai",
+            "href": "https://lurnable.ai/colleges-universities",
+            "link": "Read More"
+          },
+          {
+            "title": "Labelled Profiles",
+            "text": "Reach Students Exploring Your Subjects, Clearly Marked",
+            "href": "/universities",
+            "link": "Read More"
+          },
+          {
+            "title": "Strategy & Partnerships",
+            "text": "Internationalisation Advice Since 2005",
+            "href": "/governments-investors",
+            "link": "Read More"
+          }
+        ],
+        "min": 280
+      },
+      {
         "k": "faq",
         "title": "Questions Universities Ask",
         "items": [
