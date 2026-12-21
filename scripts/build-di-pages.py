@@ -38,6 +38,9 @@ def parse(name):
     for sec in sections:
         head, _, body = sec.partition("\n")
         body = re.split(r"\n## ", body)[0]
+        # Founder approved "Three Directions" on 21 Dec 2026, with Entrepreneurship in place of Enterprise.
+        if head.strip().startswith("Three Directions"):
+            body = re.sub(r"\n>.*Founder to confirm.*", "", body).replace("Enterprise", "Entrepreneurship")
         if "Founder to confirm" in body:
             held.append(f"{path}: {head.strip()}")
             continue

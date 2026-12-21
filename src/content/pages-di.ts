@@ -311,6 +311,27 @@ export const DI_PAGES: Page[] = [
       },
       {
         "k": "cards",
+        "eyebrow": "Three Directions, Not One Job Title",
+        "title": "Employment, Entrepreneurship or Research",
+        "items": [
+          {
+            "title": "Employment",
+            "text": "Roles, Routes & Employers That Fit"
+          },
+          {
+            "title": "Entrepreneurship",
+            "text": "Ideas, Skills & First Steps to Build Your Own"
+          },
+          {
+            "title": "Research",
+            "text": "Questions, Subjects & Places to Pursue Them"
+          }
+        ],
+        "min": 280,
+        "intro": "Before choosing a job title, we help a student see which kind of working life draws them: working for an organisation, building something of their own, or researching and discovering. Each leads to different next steps."
+      },
+      {
+        "k": "cards",
         "eyebrow": "Age Matters",
         "title": "\"Career Direction\" Means Something Different at 12, 16 & 21",
         "items": [
@@ -327,7 +348,8 @@ export const DI_PAGES: Page[] = [
             "text": "Confirm a Direction, Then Plan the First Real Steps"
           }
         ],
-        "min": 280
+        "min": 280,
+        "tint": true
       },
       {
         "k": "faq",
