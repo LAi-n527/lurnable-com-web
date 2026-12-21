@@ -62,6 +62,71 @@
       "source": "/library/cdi-certification-what-it-means",
       "destination": "/ladi",
       "permanent": true
+    },
+    {
+      "source": "/academy",
+      "destination": "/ladi",
+      "permanent": true
+    },
+    {
+      "source": "/schools",
+      "destination": "/schools-colleges",
+      "permanent": true
+    },
+    {
+      "source": "/platform",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/ecosystem",
+      "destination": "/technology",
+      "permanent": true
+    },
+    {
+      "source": "/higher-education",
+      "destination": "/universities",
+      "permanent": true
+    },
+    {
+      "source": "/aspire",
+      "destination": "/uep",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-teens",
+      "destination": "/ucp",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-athletes",
+      "destination": "/ucp",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-gifted",
+      "destination": "/ucp",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-first-gen",
+      "destination": "/ucp",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-stem-girls",
+      "destination": "/ucp",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-sen",
+      "destination": "/ucp",
+      "permanent": true
+    },
+    {
+      "source": "/ucp-school-leavers",
+      "destination": "/ucp",
+      "permanent": true
     }
   ]
 }
