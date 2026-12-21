@@ -64,7 +64,7 @@ export const INSTITUTIONAL_PAGES: Page[] = [
       ] },
       SIDES(true),
       { k: "cases", eyebrow: "Selected Engagements", title: "Selected Engagements", intro: "Clients stay confidential, so each is described by type, not name.",
-        items: pick([...PARTNERSHIPS, ...SPORT, ...INTERNATIONALISATION], ["British Endorsement for Vocational Diplomas", "Wales & India Football Development", "Central International Students Office"]) },
+        items: pick([...PARTNERSHIPS, ...SPORT, ...INTERNATIONALISATION], ["British Endorsement for Vocational Diplomas", "Grassroots Football Academy Development", "Central International Students Office"]) },
       DATA_AI,
       PROCESS,
       { k: "logos", orgs: true, line: "Lurnable Ltd is on the UK Register of Learning Providers (UKPRN 10089493)." },
