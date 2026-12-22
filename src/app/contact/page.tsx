@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { SiteHeader, SiteFooter } from "@/components/Chrome";
 import { PageTop } from "@/components/PageTop";
-import { ContactForm } from "@/components/ContactForm";
+import { ask } from "@/lib/ask";
 
 // Same content as the current Contact page (Replit client/src/pages/contact.tsx), in the new design.
-// The form still posts to /api/contact on the current platform until the lurnable.ai Front Desk is ready.
+// Every enquiry goes to the Front Desk on lurnable.ai (founder, 22 Dec 2026).
 export const metadata: Metadata = {
   title: "Contact Lurnable: Get in Touch",
   description: "Get in touch with Lurnable. WhatsApp us in the UK (+44 78719 54545) or India (+91 91590 54545), or send us a message.",
@@ -14,6 +14,11 @@ export const metadata: Metadata = {
 const DIRECT = [
   { href: "https://wa.me/447871954545", label: "WhatsApp or Call (UK)", value: "+44 78719 54545" },
   { href: "https://wa.me/919159054545", label: "WhatsApp or Call (India)", value: "+91 91590 54545" },
+];
+const DESK = [
+  { href: ask({ audience: "parent" }), label: "I'm a Parent", value: "Ask About Your Child" },
+  { href: ask({ audience: "student" }), label: "I'm a Student", value: "Ask About Your Next Step" },
+  { href: ask({ audience: "school" }), label: "School, College or Partner", value: "Talk to Our Team" },
 ];
 const SOCIAL = [
   { href: "https://www.facebook.com/lurnable", label: "Facebook" },
@@ -31,7 +36,14 @@ export default function Page() {
           <div className="wrap contact">
             <div className="contact-form">
               <h2>Send Us a Message</h2>
-              <ContactForm />
+              <p>Choose Who You Are. It Takes a Minute, &amp; We Reply Personally.</p>
+              <div className="contact-desk">
+                {DESK.map((d) => (
+                  <a key={d.href} href={d.href} target="_blank" rel="noopener noreferrer" className="contact-card">
+                    <span>{d.label}</span><b>{d.value}</b>
+                  </a>
+                ))}
+              </div>
             </div>
             <aside className="contact-side" aria-label="Other ways to reach us">
               <h2>Or Reach Us Directly</h2>

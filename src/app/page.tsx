@@ -61,7 +61,7 @@ export default function Home() {
             </div>
           </div>
           <div className="btns" style={{ alignItems: "center" }}>
-            <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
+            <a href={CONSULT} className="btn btn-lime" target="_blank" rel="noopener noreferrer">Book a Free Consultation</a>
             <span style={{ color: "var(--ink-soft)" }}>Not sure which fits? The consultation is free, and we’ll tell you honestly.</span>
           </div>
         </Section>
