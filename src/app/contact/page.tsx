@@ -7,7 +7,7 @@ import { ask } from "@/lib/ask";
 // Every enquiry goes to the Front Desk on lurnable.ai (founder, 22 Dec 2026).
 export const metadata: Metadata = {
   title: "Contact Lurnable: Get in Touch",
-  description: "Get in touch with Lurnable. WhatsApp us in the UK (+44 78719 54545) or India (+91 91590 54545), or send us a message.",
+  description: "Get in touch with Lurnable. WhatsApp us in the UK (+44 7830 850845) or India (+91 91590 54545), or ask us on our Front Desk.",
   alternates: { canonical: "/contact" },
 };
 
