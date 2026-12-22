@@ -164,7 +164,7 @@ export function Faq({ items }: { items: [string, string][] }) {
   );
 }
 
-export function Cta({ title, line, label = "Book a Free Consultation", href = "/contact" }: { title: string; line: string; label?: string; href?: string }) {
+export function Cta({ title, line, label = "Book a Free Consultation", href = "https://lurnable.ai/ask?source=lurnable.com&audience=parent" }: { title: string; line: string; label?: string; href?: string }) {
   return (
     <section className="section" style={{ paddingTop: 16 }}>
       <div className="wrap">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Icon } from "./Icon";
 import { BackToTop } from "./BackToTop";
 import { ext } from "@/lib/ext";
+import { ask } from "@/lib/ask";
 
 // Header: who it's for ("for" in lower-case italics), then the main action.
 const L = (n: { label: string; pre?: boolean }) => n.pre ? <span><i className="for">for</i>&nbsp;{n.label}</span> : n.label;
@@ -17,7 +18,7 @@ const NAV = [
   { href: "/students", label: "Students", pre: true },
 ] as const;
 
-export const CONSULT = "/contact";
+export const CONSULT = ask({ audience: "parent" });
 
 // These sign-in pages stay on the current platform (see ROUTES.md in lurnable-com-replit).
 const SIGN_IN = [
@@ -39,7 +40,7 @@ export function SiteHeader({ current }: { current?: string }) {
           ) : (
             <Link key={n.href} href={n.href} className="link" aria-current={current === n.href ? "page" : undefined}>{L(n)}</Link>
           ))}
-          <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
+          <a href={CONSULT} className="btn btn-lime" {...ext(CONSULT)}>Book a Free Consultation</a>
         </nav>
         <details className="mobile-menu">
           <summary className="menu-toggle" aria-label="Open menu"><Icon name="menu" /></summary>
@@ -47,7 +48,7 @@ export function SiteHeader({ current }: { current?: string }) {
             {NAV.map((n) => "items" in n ? (
               <div key={n.label} className="menu-group"><p className="menu-label">{L(n)}</p>{n.items.map((i) => <Link key={i.href} href={i.href}>{i.label}</Link>)}</div>
             ) : <Link key={n.href} href={n.href}>{L(n)}</Link>)}
-            <Link href={CONSULT} className="btn btn-lime">Book a Free Consultation</Link>
+            <a href={CONSULT} className="btn btn-lime" {...ext(CONSULT)}>Book a Free Consultation</a>
           </div>
         </details>
       </div>

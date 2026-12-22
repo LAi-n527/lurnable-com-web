@@ -8,6 +8,7 @@ import { PROOF_PAGES } from "@/content/pages-proof";
 import { INSTITUTIONAL_PAGES } from "@/content/pages-institutional";
 import { DI_PAGES } from "@/content/pages-di";
 import type { Page } from "@/content/types";
+import { askForPage, withFrontDesk } from "@/lib/ask";
 
 const ALL: Page[] = [...PAGES, ...WHO_PAGES, ...INSTITUTIONAL_PAGES, ...PROOF_PAGES, ...DI_PAGES];
 const find = (slug: string[]) => ALL.find((p) => p.path === slug.join("/"));
@@ -45,7 +46,7 @@ export default async function Route({ params }: { params: Promise<{ slug: string
   return (
     <>
       <SiteHeader current={page.nav} />
-      <main id="main"><RenderPage page={page} /></main>
+      <main id="main"><RenderPage page={withFrontDesk(page, askForPage(page.path))} /></main>
       <SiteFooter />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
     </>
