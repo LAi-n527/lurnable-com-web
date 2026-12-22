@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 const DIRECT = [
-  { href: "https://wa.me/447871954545", label: "WhatsApp or Call (UK)", value: "+44 78719 54545" },
+  { href: "https://wa.me/447830850845", label: "WhatsApp or Call (UK)", value: "+44 7830 850845" },
   { href: "https://wa.me/919159054545", label: "WhatsApp or Call (India)", value: "+91 91590 54545" },
 ];
 const DESK = [
