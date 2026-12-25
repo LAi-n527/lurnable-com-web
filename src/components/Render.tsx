@@ -321,7 +321,7 @@ function BlockView({ b }: { b: Block }) {
                   <dl>
                     <div><dt>Situation</dt><dd>{c.situation}</dd></div>
                     <div><dt>What We Did</dt><dd>{c.approach}</dd></div>
-                    <div className="impact" style={{ borderColor: ink(tone) }}><dt style={{ color: ink(tone) }}>Impact</dt><dd>{c.impact}</dd></div>
+                    {c.impact ? <div className="impact" style={{ borderColor: ink(tone) }}><dt style={{ color: ink(tone) }}>Impact</dt><dd>{c.impact}</dd></div> : null}
                   </dl>
                 </article>
               );
