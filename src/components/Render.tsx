@@ -323,6 +323,7 @@ function BlockView({ b }: { b: Block }) {
                     <div><dt>What We Did</dt><dd>{c.approach}</dd></div>
                     {c.impact ? <div className="impact" style={{ borderColor: ink(tone) }}><dt style={{ color: ink(tone) }}>Impact</dt><dd>{c.impact}</dd></div> : null}
                   </dl>
+                  {c.link ? <a className="more" href={c.link.href} {...ext(c.link.href)} style={{ color: ink(tone), fontWeight: 800 }}>{t(c.link.label)} →</a> : null}
                 </article>
               );
             })}

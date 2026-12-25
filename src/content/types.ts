@@ -39,7 +39,7 @@ export type Block =
   | { k: "unis"; logos?: [string, string][]; eyebrow: string; title: string; intro?: string; items: { region: string; names: string[] }[]; foot?: string; tint?: boolean };
 
 /** An anonymised engagement: client named by type only, never by name. */
-export type Case = { title: string; client: string; time: string; where: string; situation: string; approach: string; impact?: string; tone?: Tone };
+export type Case = { title: string; client: string; time: string; where: string; situation: string; approach: string; impact?: string; link?: { label: string; href: string }; tone?: Tone };
 
 export type Page = {
   path: string; metaTitle: string; description: string; nav?: string; crumb: string;
