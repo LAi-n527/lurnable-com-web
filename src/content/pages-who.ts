@@ -166,7 +166,7 @@ export const WHO_PAGES: Page[] = [
       ] },
       { k: "cards", eyebrow: "Two Ways In", title: "Two Ways to Work with Us", tint: true, min: 360, button: { label: "Talk to Us", href: "/contact?topic=universities" }, items: [
         { title: "For Your Students Now", text: "Placement drives, offers, faculty mentoring and outcome reports by batch, on lurnable.ai. Built first for colleges and universities in India.", href: "https://lurnable.ai/colleges-universities", link: "See Lurnable for Colleges & Universities", tone: "indigo" },
-        { title: "For Students Choosing Their Next Step", text: "A clear profile on the Lurnable platforms, labelled as yours, for students exploring your subjects. Profiles never change what we recommend to a student, and never buy a place in LIRA™, our institution ranking.", tone: "gold" },
+        { title: "For Students Choosing Their Next Step", text: "A clear profile on the Lurnable platforms, labelled as yours, for students exploring your subjects. Profiles never change what we recommend to a student, and never buy a place in LIRA™, our evidence index for universities and courses.", tone: "gold" },
       ] },
       { k: "cards", eyebrow: "Our Rules", title: "How We Keep It Fair", style: "icon", min: 240, items: [
         { title: "No Commissions or Referral Fees", text: "We never take a fee for sending a student to a university. Our programmes work for students, and only for students.", icon: "noFee", tone: "coral" },
@@ -181,7 +181,7 @@ export const WHO_PAGES: Page[] = [
       { k: "faq", title: "Questions Universities Ask", items: [
         ["Can We Pay to Be Recommended to Students?", "No. You can have a labelled profile, but recommendations depend only on the student, and we take no commissions or referral fees for students who apply or enrol."],
         ["Will We Receive Student Data?", "Not today. Student connections stay switched off until our legal review is complete, and then only with the student's consent (and a parent's for under-18s)."],
-        ["What Is LIRA™?", "Our institution ranking. It's ours alone, and no university can pay to be placed in it."],
+        ["What Is LIRA™?", "Our evidence index for universities and courses: it compares each only with similar ones and always shows its confidence. It is never a league table, and no university can pay to be placed in it."],
         ["Do You Work with Universities Outside India & the UK?", "Yes. Tell us where you are and who you want to reach."],
         ["Can You Advise on International Recruitment or Partnerships?", "Yes. See our work with governments and education bodies on the Governments page."],
       ] },
@@ -254,7 +254,7 @@ export const WHO_PAGES: Page[] = [
         { title: "Personal Advisory · lurnable.com", text: "Polymaths, UCP and UEP students use it with their advisor.", href: "/advisory", link: "Our Programmes", tone: "coral" },
       ] },
       { k: "cards", eyebrow: "What Powers Lurnable", title: "What Powers Lurnable", style: "icon", tint: true, min: 260, button: { label: "See It on lurnable.ai", href: "https://lurnable.ai" }, items: [
-        { title: "Lurnable Decision Intelligence (LDI)", text: "Our method for big education and career choices, covering PRISM™, Career Decision Fit™, LIRA™, DECIDE™ and 3-P.", icon: "eye" },
+        { title: "Lurnable Decision Intelligence (LDI)", text: "Our method for big education and career choices, covering PRISM™, Career Decision Fit™, LIRA™, DECIDE™ and 4-P.", icon: "eye" },
         { title: "Atri", text: "Our AI coach. Atri drafts, nudges and explains; a person approves what matters.", icon: "ai" },
         { title: "Lurnable Atlas", text: "The set of instruments a student completes, from interests and values to how they handle setbacks.", icon: "globe" },
         { title: "Our Own Data", text: "Careers, courses, routes and institutions, built and checked by our team since 2009.", icon: "notes" },
@@ -263,9 +263,9 @@ export const WHO_PAGES: Page[] = [
       { k: "cards", eyebrow: "The Frameworks", title: "The Frameworks in One Line Each", intro: "We publish what each framework is for, not how it scores.", min: 200, button: { label: "What Is Decision Intelligence?", href: "/decision-intelligence" }, items: [
         { title: "PRISM™", text: "The dimensions we look at to understand a student." },
         { title: "Career Decision Fit™", text: "How well a career fits a student's evidence." },
-        { title: "LIRA™", text: "Our ranking of institutions." },
+        { title: "LIRA™", text: "Our evidence index for universities and courses, never a league table." },
         { title: "DECIDE™", text: "The steps from an open question to a choice a student can stand behind." },
-        { title: "3-P", text: "Purpose, Post-study plans and Place: how we think about studying abroad." },
+        { title: "4-P", text: "Purpose, Post-Study Plans, Place & Preparation: whether and where to study, and how ready a student is." },
       ] },
       { k: "panel", eyebrow: "The Numbers Today", title: "The Numbers Today", stats: [{ n: "130", l: "Career Fields" }, { n: "4,200+", l: "Careers, Each Placed in a Field" }, { n: "900+", l: "Approved Routes into Careers" }],
         foot: "We've used our own datasets since 2009 and AI in our work since 2019." },

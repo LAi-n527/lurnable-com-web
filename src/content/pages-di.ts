@@ -48,15 +48,15 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "LIRA™",
-            "Our ranking of universities and other institutions."
+            "Our evidence index for universities and courses, never a league table."
           ],
           [
             "DECIDE™",
             "Our structured process from an open question to a choice a student can explain."
           ],
           [
-            "3-P",
-            "Purpose, Post-study plans and Place: how we decide whether and where to study abroad."
+            "4-P",
+            "Purpose, Post-Study Plans, Place & Preparation: whether and where to study, and how ready the student is."
           ]
         ],
         "intro": "We publish what each framework is for. How they work stays ours.",
@@ -89,7 +89,7 @@ export const DI_PAGES: Page[] = [
           "label": "How We Use AI",
           "href": "/how-we-use-ai"
         },
-        "intro": "Atri, our AI coach, drafts and nudges. An advisor or counsellor approves anything that reaches a student."
+        "intro": "Revisit. Atri, our AI coach, drafts and nudges. An advisor or counsellor approves anything that reaches a student."
       },
       {
         "k": "cards",
@@ -105,13 +105,13 @@ export const DI_PAGES: Page[] = [
           {
             "title": "Free Tools",
             "text": "Careers, Selectors & Calculators on lurnable.app",
-            "href": "https://lurnable.app",
+            "href": "https://lurnable.app?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence",
             "link": "Read More"
           },
           {
             "title": "Schools & Colleges",
             "text": "The Full Platform on lurnable.ai",
-            "href": "https://lurnable.ai",
+            "href": "https://lurnable.ai?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence",
             "link": "Read More"
           }
         ],
@@ -158,9 +158,15 @@ export const DI_PAGES: Page[] = [
             "text": "Every Subject Choice Opens or Narrows the Next",
             "href": "/decision-intelligence/education",
             "link": "Read More"
+          },
+          {
+            "title": "For Colleges",
+            "text": "Recruit, Retain & Progress, With the Evidence",
+            "href": "/decision-intelligence/for-colleges",
+            "link": "Read More"
           }
         ],
-        "min": 300,
+        "min": 280,
         "intro": "Decision intelligence looks different depending on where you're standing."
       },
       {
@@ -169,11 +175,11 @@ export const DI_PAGES: Page[] = [
         "items": [
           [
             "What is decision intelligence for education?",
-            "It's a structured, evidence-based way of making big education choices, such as subjects, courses, universities and countries. It starts with understanding the student, then weighs real options against real evidence. At Lurnable it's called Lurnable Decision Intelligence (LDI)."
+            "Education decision intelligence, also called decision intelligence for education, is decision intelligence applied to subjects, courses, universities and where to study, so each choice is made with evidence and with the next one in view. At Lurnable it's part of Lurnable Decision Intelligence (LDI)."
           ],
           [
             "What is career decision intelligence?",
-            "It's decision intelligence applied to careers. Instead of handing a student a list of jobs, it builds self-knowledge first, then tests career options against evidence until the student can explain their choice."
+            "Career decision intelligence, also called decision intelligence for careers, is decision intelligence applied to choosing a career direction: self-knowledge first, then real options tested against evidence, ending in a choice the student can explain."
           ],
           [
             "Is decision intelligence the same as career counselling?",
@@ -181,11 +187,11 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "How is it different from decision intelligence in business?",
-            "In business, decision intelligence usually means data and analytics for company decisions. Lurnable's use is personal and educational: helping young people, from age 11 through school, college and university, make choices about their own education and career."
+            "In business, decision intelligence usually means data and analytics for company decisions. Lurnable's use is personal and educational: helping young people, from age 11, make choices about their own education and career."
           ],
           [
             "Who is it for?",
-            "Students from age 11 through school, college and university, their parents, and the schools, colleges and universities that support them, in the UK, India and the UAE."
+            "Young people from age 11, through school, college and university, their parents, and the schools, colleges and universities that support them, in the UK, India and the UAE."
           ],
           [
             "Does Lurnable publish how its frameworks score?",
@@ -221,8 +227,13 @@ export const DI_PAGES: Page[] = [
         "hasDefinedTerm": [
           {
             "@type": "DefinedTerm",
+            "name": "Decision intelligence for education & careers",
+            "description": "Decision intelligence for education & careers is a structured, evidence-based way of making big education and career choices: understanding the person first, then weighing real options against real evidence, one step at a time."
+          },
+          {
+            "@type": "DefinedTerm",
             "name": "Lurnable Decision Intelligence (LDI)",
-            "description": "Lurnable's method for decision intelligence in education and careers. It brings together PRISM™, Career Decision Fit™, LIRA™, DECIDE™ and 3-P."
+            "description": "Lurnable's method for decision intelligence in education and careers. It brings together PRISM™, Career Decision Fit™, LIRA™, DECIDE™ and 4-P."
           },
           {
             "@type": "DefinedTerm",
@@ -237,7 +248,7 @@ export const DI_PAGES: Page[] = [
           {
             "@type": "DefinedTerm",
             "name": "LIRA™",
-            "description": "Lurnable's ranking of universities and other institutions."
+            "description": "LIRA™ is Lurnable's evidence index for universities and courses: it compares each only with similar ones and always shows its confidence. It is never a league table. (Corrected 25 Dec 2026 to match the platform: LIRA is shown as a profile, never a ranking.)"
           },
           {
             "@type": "DefinedTerm",
@@ -246,8 +257,68 @@ export const DI_PAGES: Page[] = [
           },
           {
             "@type": "DefinedTerm",
-            "name": "3-P",
-            "description": "Purpose, Post-study plans and Place: Lurnable's method for deciding whether and where to study abroad."
+            "name": "4-P",
+            "description": "Purpose, Post-Study Plans, Place & Preparation: Lurnable's method for deciding whether and where to study, and how ready a student is. (Replaced 3-P, founder 25 Dec 2026.)"
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Education decision intelligence",
+            "description": "Education decision intelligence, also called decision intelligence for education, is decision intelligence applied to subjects, courses, universities and where to study, so each choice is made with evidence and with the next one in view."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Decision intelligence for education",
+            "description": "Education decision intelligence, also called decision intelligence for education, is decision intelligence applied to subjects, courses, universities and where to study, so each choice is made with evidence and with the next one in view."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Career decision intelligence",
+            "description": "Career decision intelligence, also called decision intelligence for careers, is decision intelligence applied to choosing a career direction: self-knowledge first, then real options tested against evidence, ending in a choice the student can explain."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Decision intelligence for careers",
+            "description": "Career decision intelligence, also called decision intelligence for careers, is decision intelligence applied to choosing a career direction: self-knowledge first, then real options tested against evidence, ending in a choice the student can explain."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Decision intelligence for students",
+            "description": "Decision intelligence for students is a calm, step-by-step way for a young person to make their own big choices, with evidence and someone to think them through with."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Decision intelligence for schools",
+            "description": "Decision intelligence for schools is guidance run as a process every student works through over time, with evidence at each step and a record the school can show."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Decision intelligence for colleges",
+            "description": "Decision intelligence for colleges is guidance that helps a college recruit the right students, keep them on the right course and get them to a good next step, with a record of each student's decisions as evidence."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Career decision framework",
+            "description": "Lurnable's career decision framework, the career decision-making models it uses, is Lurnable Decision Intelligence: PRISM™, Career Decision Fit™ and DECIDE™ for careers, with LIRA™ and 4-P where study is involved."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Career decision-making models",
+            "description": "Lurnable's career decision framework, the career decision-making models it uses, is Lurnable Decision Intelligence: PRISM™, Career Decision Fit™ and DECIDE™ for careers, with LIRA™ and 4-P where study is involved."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Career decision-making tool",
+            "description": "lurnable.app is Lurnable's free career decision-making tool for families and students: a career decision platform with careers, courses, calculators and Career Assessments."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Career decision platform",
+            "description": "lurnable.app is Lurnable's free career decision-making tool for families and students: a career decision platform with careers, courses, calculators and Career Assessments."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "School decision intelligence software",
+            "description": "lurnable.ai is Lurnable's school decision intelligence software, for schools in India and UK FE colleges first."
           }
         ]
       }
@@ -287,7 +358,7 @@ export const DI_PAGES: Page[] = [
       {
         "k": "process",
         "eyebrow": "How Lurnable Approaches Career Decisions",
-        "title": "From Who You Are to a Career You Can Explain",
+        "title": "A Career Decision Framework, Not a Quiz",
         "items": [
           {
             "title": "Understand the Student",
@@ -306,7 +377,7 @@ export const DI_PAGES: Page[] = [
             "text": "Validation tasks in the real world, then a decision with written reasons, made by the student."
           }
         ],
-        "intro": "We name our frameworks but don't publish how they score.",
+        "intro": "Lurnable's career decision framework, the career decision-making models it uses, is Lurnable Decision Intelligence: PRISM™, Career Decision Fit™ and DECIDE™ for careers, with LIRA™ and 4-P where study is involved. We name our frameworks but don't publish how they score.",
         "tint": true
       },
       {
@@ -372,6 +443,10 @@ export const DI_PAGES: Page[] = [
             "That's expected. The aim is a way of deciding that a young person can use again whenever their situation changes."
           ],
           [
+            "Which career decision-making models does Lurnable use?",
+            "Lurnable's career decision framework, the career decision-making models it uses, is Lurnable Decision Intelligence: PRISM™, Career Decision Fit™ and DECIDE™ for careers, with LIRA™ and 4-P where study is involved. We publish what each is for, not how it's calculated."
+          ],
+          [
             "Do you suggest careers that don't exist yet?",
             "We include new and emerging roles alongside established ones, and we show the skills that carry across many careers."
           ]
@@ -386,14 +461,14 @@ export const DI_PAGES: Page[] = [
         },
         "secondary": {
           "label": "Explore careers for free on lurnable.app",
-          "href": "https://lurnable.app/careers"
+          "href": "https://lurnable.app/careers?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-careers"
         }
       }
     ],
     "hero": {
       "eyebrow": "Career Decision Intelligence",
       "title": "Career Guidance Was Built for a World That No Longer Exists",
-      "lead": "Career decision intelligence is a structured way of choosing a career direction. A young person learns about themselves first, then tests real career options against evidence until they can explain their choice and change it later if they need to.",
+      "lead": "Career decision intelligence, also called decision intelligence for careers, is decision intelligence applied to choosing a career direction: self-knowledge first, then real options tested against evidence, ending in a choice the student can explain.",
       "buttons": [
         {
           "label": "Book a Free Consultation",
@@ -459,16 +534,16 @@ export const DI_PAGES: Page[] = [
         "k": "text",
         "eyebrow": "Every System, One Approach",
         "title": "The Same Approach Across Curricula & Countries",
-        "text": "The implications of a subject choice differ between systems, so our guidance follows the student's own: GCSE and A Levels, the IB, CBSE, ICSE and state boards, with routes in the UK, India and the UAE."
+        "text": "The implications of a subject choice differ between systems, so our guidance follows the student's own. Live today: Subject Choices at 14 for GCSE, IGCSE, CBSE, ICSE & State Boards, and Routes After School in the UK & India, each with what later study at A Level, IB or Class 11–12 needs."
       },
       {
         "k": "text",
         "eyebrow": "Studying Abroad",
         "title": "Thinking About Studying Abroad? Start With Why.",
-        "text": "Our 3-P method looks at Purpose (why study abroad), Post-study plans (what you'd do afterwards) and Place (which country fits), in that order, before any shortlist.",
+        "text": "Our 4-P method looks at Purpose (why study), Post-Study Plans (what you'll do with it: work, further study, enterprise or research), Place (which country fits) and Preparation (how ready you are), in that order, before any shortlist.",
         "link": {
           "label": "Compare countries for free",
-          "href": "https://lurnable.app/study-destination"
+          "href": "https://lurnable.app/study-destination?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-education"
         },
         "tint": true
       },
@@ -485,12 +560,12 @@ export const DI_PAGES: Page[] = [
             "Strength matters, but so do interest and where you want to go. The best choices usually sit where all three meet."
           ],
           [
-            "What is the 3-P method?",
-            "Lurnable's way of deciding whether and where to study abroad: Purpose, Post-study plans, then Place."
+            "What is the 4-P method?",
+            "Lurnable's way of deciding whether and where to study, and how ready a student is: Purpose, Post-Study Plans, Place and Preparation."
           ],
           [
-            "How do you rank universities?",
-            "With LIRA™, our institution ranking. Universities can't pay to be placed in it, and we take no commissions or referral fees from them."
+            "Do you rank universities?",
+            "No. LIRA™ is Lurnable's evidence index for universities and courses: it compares each only with similar ones and always shows its confidence. It is never a league table. Universities can't pay to change it, and we take no commissions or referral fees from them."
           ],
           [
             "Is it too late to change subjects?",
@@ -507,14 +582,14 @@ export const DI_PAGES: Page[] = [
         },
         "secondary": {
           "label": "Try the free Subject Builder",
-          "href": "https://lurnable.app/subject-builder"
+          "href": "https://lurnable.app/subject-builder?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-education"
         }
       }
     ],
     "hero": {
       "eyebrow": "Education Decision Intelligence",
       "title": "Subject Choice Shapes Everything That Follows",
-      "lead": "Education decision intelligence applies a structured, evidence-based process to subject, course and university choices. Because each choice opens or narrows the next, a student sees the whole path before deciding, not just the next form to fill in.",
+      "lead": "Education decision intelligence, also called decision intelligence for education, is decision intelligence applied to subjects, courses, universities and where to study, so each choice is made with evidence and with the next one in view. Because each choice opens or narrows the next, a student sees the whole path before deciding, not just the next form to fill in.",
       "buttons": [
         {
           "label": "Book a Free Consultation",
@@ -602,7 +677,7 @@ export const DI_PAGES: Page[] = [
           {
             "title": "Free Tools",
             "text": "Careers, Selectors & Calculators on lurnable.app",
-            "href": "https://lurnable.app/tools",
+            "href": "https://lurnable.app/tools?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-students",
             "link": "Read More"
           },
           {
@@ -636,6 +711,10 @@ export const DI_PAGES: Page[] = [
         "title": "Questions Students Ask",
         "items": [
           [
+            "What is decision intelligence for students?",
+            "Decision intelligence for students is a calm, step-by-step way for a young person to make their own big choices, with evidence and someone to think them through with. Every decision moves through five states: Exploring → Tentative → Validated → Decided → Revisit."
+          ],
+          [
             "What if I have no idea what I want to do?",
             "That's the most common place to start. The first step is understanding yourself, not picking a job."
           ],
@@ -667,9 +746,9 @@ export const DI_PAGES: Page[] = [
       }
     ],
     "hero": {
-      "eyebrow": "For Students · Age 11+",
+      "eyebrow": "For Students · From Age 11",
       "title": "You're Not Confused. You're Overwhelmed. There's a Difference.",
-      "lead": "Confusion means you don't have enough information. Overwhelm means you have too much and no way to sort it. Decision intelligence gives you that way: understand yourself, look at real options, test them, then decide.",
+      "lead": "Decision intelligence for students is a calm, step-by-step way for a young person to make their own big choices, with evidence and someone to think them through with. Confusion means you don't have enough information; overwhelm means you have too much and no way to sort it. This gives you the way.",
       "buttons": [
         {
           "label": "Book a Free Consultation",
@@ -860,15 +939,16 @@ export const DI_PAGES: Page[] = [
             "text": "What Each Student Explored, Tried & Decided"
           },
           {
-            "title": "For FE Colleges Too",
-            "text": "Placements, T Levels & Apprenticeships Alongside Guidance"
+            "title": "Colleges Have Their Own Page",
+            "text": "Recruit, Retain & Progress for UK FE Colleges → /decision-intelligence/for-colleges"
           }
         ],
         "min": 240,
         "button": {
-          "label": "The full detail is on lurnable.ai",
-          "href": "https://lurnable.ai/schools"
+          "label": "Read More",
+          "href": "https://lurnable.ai/schools?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-schools"
         },
+        "intro": "lurnable.ai is Lurnable's school decision intelligence software, for schools in India and UK FE colleges first. The full detail is on lurnable.ai.",
         "tint": true
       },
       {
@@ -877,7 +957,7 @@ export const DI_PAGES: Page[] = [
         "items": [
           [
             "What is decision intelligence for schools?",
-            "A way of running careers and education guidance as a process every student works through over time, with evidence at each step and a record the school can show."
+            "Decision intelligence for schools is guidance run as a process every student works through over time, with evidence at each step and a record the school can show."
           ],
           [
             "Does Lurnable cover the updated Gatsby Benchmarks?",
@@ -902,18 +982,151 @@ export const DI_PAGES: Page[] = [
         "title": "Bring Decision Intelligence Into Your School",
         "button": {
           "label": "See Lurnable for Schools",
-          "href": "https://lurnable.ai/schools"
+          "href": "https://lurnable.ai/schools?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-schools"
         }
       }
     ],
     "hero": {
       "eyebrow": "For Schools & Colleges",
       "title": "The Gatsby Benchmarks Were Refreshed for the Next Ten Years. Your Guidance Can Be Too.",
-      "lead": "Decision intelligence for schools means every student works through their big choices in small, evidence-based steps over time, and the school keeps a clear record of that work. Lurnable provides it on lurnable.ai for schools, UK FE colleges and schools in India and the UAE.",
+      "lead": "Decision intelligence for schools is guidance run as a process every student works through over time, with evidence at each step and a record the school can show. Lurnable provides it on lurnable.ai, first for schools in India (Grades 6–12), and for UK schools too.",
       "buttons": [
         {
           "label": "See Lurnable for Schools",
-          "href": "https://lurnable.ai/schools"
+          "href": "https://lurnable.ai/schools?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-schools"
+        }
+      ]
+    }
+  },
+  {
+    "path": "decision-intelligence/for-colleges",
+    "crumb": "For Colleges",
+    "metaTitle": "Decision Intelligence for Colleges: UK FE | Lurnable",
+    "description": "Decision intelligence for colleges helps UK FE colleges recruit the right students, keep them on the right course and get them to a good next step.",
+    "blocks": [
+      {
+        "k": "cards",
+        "eyebrow": "The Pressure on Colleges",
+        "title": "Every Decision a Student Gets Wrong Lands on the College",
+        "items": [
+          {
+            "title": "Wrong Course, Found Too Late",
+            "text": "The Mismatch Shows Up After the Student Has Started"
+          },
+          {
+            "title": "Placements by Spreadsheet",
+            "text": "Hours, Hosts & Sign-Offs Chased by Hand"
+          },
+          {
+            "title": "Destinations Hard to Prove",
+            "text": "Where Students Went Next, Scattered or Unknown"
+          }
+        ],
+        "min": 280,
+        "intro": "A student on the wrong course leaves, or stays unhappy. A placement chased by email and spreadsheet eats staff time. A destination nobody followed up can't be shown to an inspector."
+      },
+      {
+        "k": "text",
+        "eyebrow": "What Changed for Colleges",
+        "title": "The Bar Rose for FE in 2025",
+        "text": "Ofsted has inspected further education and skills under its renewed framework since 10 November 2025, with report cards in place of a single overall grade. The updated Gatsby Benchmarks apply to colleges and, for the first time, independent training providers from September 2025. Both ask what each learner actually received and where they went next. Sources: Ofsted, Education inspection framework for use from November 2025; DfE careers statutory guidance, updated 8 May 2025.",
+        "tint": true
+      },
+      {
+        "k": "cards",
+        "eyebrow": "How Lurnable Works for a College",
+        "title": "Recruit, Retain, Prepare & Progress",
+        "items": [
+          {
+            "title": "1",
+            "text": "Recruit"
+          },
+          {
+            "title": "2",
+            "text": "Retain"
+          },
+          {
+            "title": "3",
+            "text": "Prepare"
+          },
+          {
+            "title": "4",
+            "text": "Progress"
+          }
+        ],
+        "min": 240
+      },
+      {
+        "k": "cards",
+        "eyebrow": "Decisions Staff Can See",
+        "title": "Every Student's Decision, at a Glance",
+        "items": [
+          {
+            "title": "Atri Drafts, Staff Approve",
+            "text": "Suggestions & Messages Checked by a Person First"
+          },
+          {
+            "title": "One Record Per Student",
+            "text": "Choices, Placements & Destinations Kept Together"
+          },
+          {
+            "title": "Families in the Loop",
+            "text": "Parents See the Same Plan at Home"
+          }
+        ],
+        "min": 280,
+        "intro": "Each decision moves through five states: Exploring → Tentative → Validated → Decided → Revisit. Staff see where every student stands and what they've tried, so a conversation starts from evidence, not from scratch. Colleges can also offer UEP, our university pathway, to students heading to university by switching on Lurnable Programmes (off by default).",
+        "tint": true
+      },
+      {
+        "k": "text",
+        "eyebrow": "Start Small",
+        "title": "Start With One Cohort",
+        "text": "A pilot term for one first-year T Level or Level 3 cohort from January, shaped with your team, with a case study at the end. Second-year progression can follow."
+      },
+      {
+        "k": "faq",
+        "title": "Questions Colleges Ask",
+        "items": [
+          [
+            "What is decision intelligence for colleges?",
+            "Decision intelligence for colleges is guidance that helps a college recruit the right students, keep them on the right course and get them to a good next step, with a record of each student's decisions as evidence."
+          ],
+          [
+            "Does it work with T Levels and apprenticeships?",
+            "Yes. T Level placements are logged and confirmed by the employer through a link, and apprenticeships sit alongside courses and university when students compare their next step."
+          ],
+          [
+            "Does using Lurnable meet Ofsted or Gatsby requirements?",
+            "No platform can promise that. Lurnable keeps a clear record of the guidance each student received, their placement and where they went next, which is the evidence inspectors and the benchmarks ask about."
+          ],
+          [
+            "Does it replace our careers team?",
+            "No. It takes the paperwork and first drafts off their desks, so they spend more time with students."
+          ],
+          [
+            "Who sees a student's information?",
+            "Staff who work with the student see their progress. Assessment results are seen only by the advisors, counsellors and safeguarding leads who work with them, not by every teacher."
+          ]
+        ]
+      },
+      {
+        "k": "cta",
+        "title": "See It With One of Your Cohorts in Mind",
+        "button": {
+          "label": "Book a Demo",
+          "href": "https://lurnable.ai/demo?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-colleges"
+        }
+      }
+    ],
+    "hero": {
+      "eyebrow": "Decision Intelligence for Colleges",
+      "title": "Recruit the Right Students. Keep Them on the Right Course. Get Them to a Good Next Step.",
+      "lead": "Decision intelligence for colleges is guidance that helps a college recruit the right students, keep them on the right course and get them to a good next step, with a record of each student's decisions as evidence. Lurnable runs it on lurnable.ai, built for UK FE colleges.",
+      "buttons": [
+        {
+          "label": "Book a Demo",
+          "href": "https://lurnable.ai/demo?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-colleges"
         }
       ]
     }
@@ -959,8 +1172,8 @@ export const DI_PAGES: Page[] = [
             "text": "Entry Data, Content & Where Graduates Go"
           },
           {
-            "title": "Fair Rankings",
-            "text": "LIRA™ Can't Be Bought & We Take No Commissions"
+            "title": "Fair Evidence",
+            "text": "LIRA™ Is Never a League Table & Can't Be Bought"
           },
           {
             "title": "Applications in Their Own Words",
@@ -978,7 +1191,7 @@ export const DI_PAGES: Page[] = [
           {
             "title": "For Your Own Students",
             "text": "Placements, Mentoring & Outcomes on lurnable.ai",
-            "href": "https://lurnable.ai/colleges-universities",
+            "href": "https://lurnable.ai/colleges-universities?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-universities",
             "link": "Read More"
           },
           {
@@ -1006,7 +1219,7 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "Can a university pay to be recommended?",
-            "No. Recommendations depend only on the student. We take no commissions or referral fees, and LIRA™, our institution ranking, can't be bought."
+            "No. Recommendations depend only on the student. We take no commissions or referral fees, and LIRA™, our evidence index, can't be bought."
           ],
           [
             "Do you share student data with universities?",
