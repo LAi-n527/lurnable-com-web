@@ -3,6 +3,7 @@ import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/figtree";
 import "./tokens.css";
 import "./site.css";
+import { Festive } from "@/components/Festive";
 import { Consent } from "@/components/Consent";
 
 export const metadata: Metadata = {
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en-GB" suppressHydrationWarning>
       <body id="top">
         <a className="skip" href="#main">Skip to Content</a>
+        <Festive />
         {children}
         <Consent />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_LD) }} />
