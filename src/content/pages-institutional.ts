@@ -29,7 +29,7 @@ const DATA_AI: Block = {
   items: [
     { title: "What Families Actually Weigh", text: "We advise students and families every week across the UK, India, the UAE and beyond, so we hear first-hand what drives their choices." },
     { title: "Country Figures, Refreshed Weekly", text: "Growth, graduate unemployment and research spending for every country, refreshed weekly from the World Bank, OECD and WIPO." },
-    { title: "Our Own Data Since 2009", text: "Careers, courses, routes and institutions, built and checked by our team, including LIRA™, our institution ranking." },
+    { title: "Our Own Data Since 2009", text: "Careers, courses, routes and institutions, built and checked by our team, including LIRA™, our evidence index for universities and courses (never a league table)." },
     { title: "AI Drafts, Consultants Decide", text: "AI helps us summarise research and draft findings faster. A consultant checks every finding and signs off every recommendation." },
     { title: "Twenty Years on the Ground", text: "Relationships with awarding bodies, institutions, governments and embassies turn analysis into approvals and partnerships." },
   ],
