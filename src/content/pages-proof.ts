@@ -66,9 +66,9 @@ export const INTERNATIONALISATION: Case[] = [
 ];
 
 export const TEACHERS: Case[] = [
-  { title: "UK Immersion for School Owners & Teachers", client: "FE College", where: "UK", time: "1 Week",
-    situation: "School owners and teachers from India wanted first-hand experience of British teaching.",
-    approach: "Designed a week of school visits, classroom observation and sessions on the British system, including special educational needs, plus all travel and stays.",
+  { title: "UK Immersion for School Owners & Leaders", client: "School Owners & Leaders, India", where: "UK", time: "1 Week",
+    situation: "School owners and senior leaders in education from India wanted first-hand experience of British teaching.",
+    approach: "Designed a week of school visits, classroom observation and sessions on the British system, including special educational needs, delivered with a UK further education college as partner, plus all travel and stays.",
     impact: "Participants returned with practical methods to use in their own classrooms and share with colleagues.", tone: "coral" },
   { title: "Teacher Development with a British Head Teacher", client: "International School", where: "India", time: "1 Week",
     situation: "An international school wanted its primary teachers to grow their practice.",
