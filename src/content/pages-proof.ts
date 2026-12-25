@@ -76,8 +76,7 @@ export const TEACHERS: Case[] = [
     impact: "A noticeable shift in how teachers approached their classrooms and resolved issues.", tone: "indigo" },
   { title: "Leadership & Entrepreneurship Programme, UK", client: "Independent School", where: "India to UK", time: "3 Months",
     situation: "A private school wanted a leadership and entrepreneurship programme for its senior students, held in the UK.",
-    approach: "Wrote the curriculum and schedule, ran the programme, and arranged travel, accommodation and care for students.",
-    impact: "An enrichment programme the school's senior students took part in, in the UK.", tone: "gold" },
+    approach: "Wrote the curriculum and schedule, ran the programme, and arranged travel, accommodation and care for students.", tone: "gold" },
 ];
 
 export const SPORT: Case[] = [
@@ -102,7 +101,7 @@ export const PROOF_PAGES: Page[] = [
     hero: { eyebrow: "Our Work", title: "Building Education Across Borders, One Engagement at a Time",
       lead: "For two decades we've helped investors, institutions and education bodies enter new markets, earn British recognition, set up international offices and develop their people. Our clients stay confidential, so each engagement is described by type, not name.",
       buttons: [TALK],
-      glance: [["Selected Engagements", "18"], ["Practice Areas", "5"], ["Countries", "UK, India & 5 More"], ["Length", "1 Week to 1 Year"]] },
+      glance: [["Selected Engagements", "18"], ["Practice Areas", "5"], ["Countries", "UK & India"], ["Length", "1 Week to 1 Year"]] },
     blocks: [
       { k: "cards", eyebrow: "Practice Areas", title: "Where We Work", min: 240, items: [
         { title: "Market Entry & Investment", text: "Acquisitions, feasibility and new campuses.", href: "#entry", link: "5 Engagements", tone: "indigo" },
@@ -148,7 +147,7 @@ export const PROOF_PAGES: Page[] = [
         ["eth", "ETH Zurich"], ["sciencespo", "Sciences Po"], ["nus", "National University of Singapore"], ["hku", "University of Hong Kong"], ["melbourne", "University of Melbourne"], ["ashoka", "Ashoka University"],
       ], eyebrow: "Where They Get Offers", title: "Where Our Students Have Received Offers",
         intro: "We help students aim for leading universities, and they've received offers across the UK, Europe, India, Asia and Australasia. Highlights include multiple offers from Wageningen University & Research, ranked first in the world for agriculture & forestry (QS by Subject 2026), and a fully funded PhD offer from Victoria University of Wellington. This list leaves out Oxford & Cambridge.",
-        foot: "Every offer was the student's own achievement. We guide the decision and the application; we never promise a place.",
+        foot: "Every offer was the student's own achievement. We guide the decision and the application; we never promise a place. Logos belong to their universities; no endorsement is implied.",
         items: [
           { region: "United Kingdom", names: ["Imperial College London", "UCL", "LSE", "King's College London", "University of Edinburgh", "University of Manchester", "University of Warwick", "University of Bristol", "Durham University", "University of Glasgow", "University of Birmingham", "University of Southampton", "University of Leeds", "University of Sheffield", "University of Nottingham", "Queen Mary University of London", "Newcastle University", "University of Exeter", "University of York", "Cardiff University", "University of Liverpool", "Queen's University Belfast"] },
           { region: "Europe", names: ["ETH Zurich", "Sciences Po", "Technical University of Munich", "LMU Munich", "Heidelberg University", "Freie Universität Berlin", "Wageningen University & Research", "Lund University", "KTH Royal Institute of Technology", "Uppsala University", "Stockholm University"] },
