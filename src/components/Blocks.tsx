@@ -154,11 +154,11 @@ export function LogoGrid({ title, logos, kind, more }: { title: string; logos: L
   );
 }
 
-export function Faq({ items }: { items: [string, string][] }) {
+export function Faq({ items }: { items: ([string, string] | [string, string, string])[] }) {
   return (
     <div className="faq">
-      {items.map(([q, a]) => (
-        <details key={q}><summary>{formatTitle(q)}</summary><p>{a}</p></details>
+      {items.map(([q, a, href]) => (
+        <details key={q}><summary>{formatTitle(q)}</summary><p>{a}{href ? <> <a href={href} {...ext(href)}>Read More →</a></> : null}</p></details>
       ))}
     </div>
   );
