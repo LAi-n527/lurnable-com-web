@@ -191,7 +191,7 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "Who is it for?",
-            "Young people from age 11, through school, college and university, their parents, and the schools, colleges and universities that support them, in the UK, India and the UAE."
+            "Young people from age 11, through school, college and university, their parents, and the schools, colleges and universities that support them."
           ],
           [
             "Does Lurnable publish how its frameworks score?",
@@ -318,7 +318,7 @@ export const DI_PAGES: Page[] = [
           {
             "@type": "DefinedTerm",
             "name": "School decision intelligence software",
-            "description": "lurnable.ai is Lurnable's school decision intelligence software, for schools in India and UK FE colleges first."
+            "description": "lurnable.ai is Lurnable's school decision intelligence software."
           }
         ]
       }
@@ -874,7 +874,7 @@ export const DI_PAGES: Page[] = [
     "path": "decision-intelligence/for-schools",
     "crumb": "For Schools",
     "metaTitle": "Decision Intelligence for Schools: Gatsby, CBSE & Careers",
-    "description": "Decision intelligence for schools and colleges: careers guidance every student works through, with a clear record of it, in the UK, India and the UAE.",
+    "description": "Decision intelligence for schools: careers guidance every student works through, with evidence at each step and a record the school can show.",
     "blocks": [
       {
         "k": "cards",
@@ -901,7 +901,11 @@ export const DI_PAGES: Page[] = [
         "k": "text",
         "eyebrow": "What Changed in England",
         "title": "The Benchmarks Changed. The Bar Rose.",
-        "text": "The Gatsby Benchmarks were first published in 2014 and updated in 2024. Since September 2025, schools, colleges and independent training providers in England are expected to use the updated version. The eight benchmark titles stay the same; what counts as meeting them has been sharpened. Sources: Gatsby Foundation; DfE statutory guidance, updated 8 May 2025.",
+        "text": "The Gatsby Benchmarks were first published in 2014 and updated in 2024. Since September 2025, schools, colleges and independent training providers in England are expected to use the updated version. The eight benchmark titles stay the same; what counts as meeting them has been sharpened.",
+        "link": {
+          "label": "Data Sources",
+          "href": "https://lurnable.app/methodology?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-schools"
+        },
         "tint": true
       },
       {
@@ -940,7 +944,7 @@ export const DI_PAGES: Page[] = [
           },
           {
             "title": "Colleges Have Their Own Page",
-            "text": "Recruit, Retain & Progress for UK FE Colleges → /decision-intelligence/for-colleges"
+            "text": "Recruit, Retain & Progress for Colleges → /decision-intelligence/for-colleges"
           }
         ],
         "min": 240,
@@ -948,7 +952,7 @@ export const DI_PAGES: Page[] = [
           "label": "Read More",
           "href": "https://lurnable.ai/schools?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-schools"
         },
-        "intro": "lurnable.ai is Lurnable's school decision intelligence software, for schools in India and UK FE colleges first. The full detail is on lurnable.ai.",
+        "intro": "lurnable.ai is Lurnable's school decision intelligence software. The full detail is on lurnable.ai.",
         "tint": true
       },
       {
@@ -961,7 +965,8 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "Does Lurnable cover the updated Gatsby Benchmarks?",
-            "lurnable.ai's Gatsby page sets out which parts of each benchmark the platform records. We don't claim a school meets a benchmark just by using it."
+            "lurnable.ai's Gatsby page sets out which parts of each benchmark the platform records. We don't claim a school meets a benchmark just by using it.",
+            "https://lurnable.ai/evidence/gatsby?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-schools"
           ],
           [
             "Do you work with schools in India and the UAE?",
@@ -989,7 +994,7 @@ export const DI_PAGES: Page[] = [
     "hero": {
       "eyebrow": "For Schools & Colleges",
       "title": "The Gatsby Benchmarks Were Refreshed for the Next Ten Years. Your Guidance Can Be Too.",
-      "lead": "Decision intelligence for schools is guidance run as a process every student works through over time, with evidence at each step and a record the school can show. Lurnable provides it on lurnable.ai, first for schools in India (Grades 6–12), and for UK schools too.",
+      "lead": "Decision intelligence for schools is guidance run as a process every student works through over time, with evidence at each step and a record the school can show. Lurnable provides it on lurnable.ai.",
       "buttons": [
         {
           "label": "See Lurnable for Schools",
@@ -1001,8 +1006,8 @@ export const DI_PAGES: Page[] = [
   {
     "path": "decision-intelligence/for-colleges",
     "crumb": "For Colleges",
-    "metaTitle": "Decision Intelligence for Colleges: UK FE | Lurnable",
-    "description": "Decision intelligence for colleges helps UK FE colleges recruit the right students, keep them on the right course and get them to a good next step.",
+    "metaTitle": "Decision Intelligence for Colleges | Lurnable",
+    "description": "Decision intelligence for colleges helps a college recruit the right students, keep them on the right course and get them to a good next step.",
     "blocks": [
       {
         "k": "cards",
@@ -1029,7 +1034,11 @@ export const DI_PAGES: Page[] = [
         "k": "text",
         "eyebrow": "What Changed for Colleges",
         "title": "The Bar Rose for FE in 2025",
-        "text": "Ofsted has inspected further education and skills under its renewed framework since 10 November 2025, with report cards in place of a single overall grade. The updated Gatsby Benchmarks apply to colleges and, for the first time, independent training providers from September 2025. Both ask what each learner actually received and where they went next. Sources: Ofsted, Education inspection framework for use from November 2025; DfE careers statutory guidance, updated 8 May 2025.",
+        "text": "Ofsted has inspected further education and skills under its renewed framework since 10 November 2025, with report cards in place of a single overall grade. The updated Gatsby Benchmarks apply to colleges and, for the first time, independent training providers from September 2025. Both ask what each learner actually received and where they went next.",
+        "link": {
+          "label": "Data Sources",
+          "href": "https://lurnable.app/methodology?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-colleges"
+        },
         "tint": true
       },
       {
@@ -1098,7 +1107,8 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "Does using Lurnable meet Ofsted or Gatsby requirements?",
-            "No platform can promise that. Lurnable keeps a clear record of the guidance each student received, their placement and where they went next, which is the evidence inspectors and the benchmarks ask about."
+            "No platform can promise that. Lurnable keeps a clear record of the guidance each student received, their placement and where they went next, which is the evidence inspectors and the benchmarks ask about.",
+            "https://lurnable.ai/evidence/gatsby?utm_source=lurnable.com&utm_medium=referral&utm_campaign=decision-intelligence-for-colleges"
           ],
           [
             "Does it replace our careers team?",

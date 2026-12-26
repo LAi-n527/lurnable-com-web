@@ -27,7 +27,7 @@ export type Block =
   | { k: "years"; eyebrow: string; title: string; intro?: string; items: { tone: Tone; kicker: string; chip: string; title: string; groups: { label: string; chips?: string[]; text?: string }[]; foot: string }[] }
   | { k: "example"; eyebrow: string; title: string; note: string; items: { title: string; fit: string; tone: Tone; forText: string; against: string }[] }
   | { k: "chips"; title: string; items: Btn[]; current?: string }
-  | { k: "faq"; title: string; eyebrow?: string; items: [string, string][] }
+  | { k: "faq"; title: string; eyebrow?: string; items: ([string, string] | [string, string, string])[] }
   | { k: "cta"; title: string; line?: string; button: Btn; secondary?: Btn }
   | { k: "note"; text: string }
   | { k: "cases"; eyebrow: string; title: string; intro?: string; tint?: boolean; id?: string; items: Case[] }
