@@ -23,7 +23,7 @@ export const CONSULT = ask({ audience: "parent" });
 // These sign-in pages stay on the current platform (see ROUTES.md in lurnable-com-replit).
 const SIGN_IN = [
   { href: "/student/login", label: "Student", note: "Your Programme & Instruments" },
-  { href: "/academy/login", label: "Advisor", note: "LADI & Your Practice" },
+  { href: "/academy/login", label: "Advisor", note: "Decisions Academy & Your Practice" },
 ];
 
 export function SiteHeader({ current }: { current?: string }) {

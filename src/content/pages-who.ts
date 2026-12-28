@@ -189,12 +189,12 @@ export const WHO_PAGES: Page[] = [
     ],
   },
 
-  // Advisors (LADI). Level names follow lurnable.ai (docs/product/ladi-offering.md): Rookie, Pro, Elite, Hall of Fame.
+  // Advisors: the Lurnable Decisions Academy (founder, 28 Dec 2026). Levels as on lurnable.ai: Associate, Advisor, Fellow, Principal. The /ladi address stays.
   {
-    path: "ladi", crumb: "Advisors", metaTitle: "LADI: Lurnable Academy for Decision Intelligence",
+    path: "ladi", crumb: "Advisors", metaTitle: "Lurnable Decisions Academy: Training for Career & Education Advisors",
     description: "Free training for career and education advisors in Lurnable's decision method. Earn the Lurnable Certified Advisor credential level by level, each signed off by a person, safeguarding first.",
-    hero: { eyebrow: "For Advisors · LADI", title: "Advise with Evidence, Not Just Experience",
-      lead: "The Lurnable Academy for Decision Intelligence (LADI) trains career and education advisors in the method we use with our own students. Learning and credentials are free.",
+    hero: { eyebrow: "For Advisors · Lurnable Decisions Academy", title: "Advise with Evidence, Not Just Experience",
+      lead: "The Lurnable Decisions Academy trains career and education advisors in the method we use with our own students. Learning and credentials are free.",
       buttons: [{ label: "Start Learning", href: "/academy/register" }] },
     blocks: [
       { k: "cards", eyebrow: "The Challenge", title: "What Advisors Tell Us", items: [
@@ -204,16 +204,16 @@ export const WHO_PAGES: Page[] = [
       ] },
       { k: "steps", eyebrow: "The Academy", title: "How the Academy Works", tint: true, button: { label: "Start Learning", href: "/academy/register" }, items: [
         { title: "Learn the Method", text: "Short modules on Lurnable Decision Intelligence: how to gather evidence, weigh options and help a student decide." },
-        { title: "Safeguarding From the Start", text: "Working closely with young people comes with duties. They're part of the Rookie level, not an add-on." },
+        { title: "Safeguarding From the Start", text: "Working closely with young people comes with duties. They're part of the Associate level, not an add-on." },
         { title: "Show Your Work", text: "Assessments, supervised practice and case work, depending on the level." },
         { title: "A Person Signs It Off", text: "No credential is issued automatically; someone on our academy team reviews each one." },
         { title: "Families Can Check", text: "Every credential can be checked on our verify page." },
       ] },
       { k: "cards", eyebrow: "Lurnable Certified Advisor", title: "Four Levels, Each Signed Off by a Person", min: 220, items: [
-        { title: "Rookie", text: "Work With Students Inside a Practice Run by a Pro", tone: "lime" },
-        { title: "Pro", text: "Open Your Own Practice", tone: "gold" },
-        { title: "Elite", text: "Supervise Other Advisors", tone: "coral" },
-        { title: "Hall of Fame", text: "By Application: Faculty & Method Contributions", tone: "indigo" },
+        { title: "Associate", text: "Work With Students Inside a Practice Run by a Certified Advisor", tone: "lime" },
+        { title: "Advisor", text: "Open Your Own Practice", tone: "gold" },
+        { title: "Fellow", text: "Supervise Other Advisors", tone: "coral" },
+        { title: "Principal", text: "By Application: Faculty & Method Contributions", tone: "indigo" },
       ] },
       { k: "cards", eyebrow: "Who It's For", title: "Who It's For", style: "icon", items: [
         { title: "Independent Advisors", text: "Add a method families can follow and a credential they can check.", icon: "advisor" },
@@ -227,9 +227,9 @@ export const WHO_PAGES: Page[] = [
       { k: "faq", title: "Questions Advisors Ask", items: [
         ["What Does It Cost?", "Learning and credentials are free."],
         ["Do I Need a Qualification to Start?", "No. Each level sets out what you need to show before you move on."],
-        ["Can I Run My Own Practice with Lurnable?", "That's what the Pro level is for. Tell us you're interested and we'll keep you updated."],
+        ["Can I Run My Own Practice with Lurnable?", "That's what the Advisor level is for. Tell us you're interested and we'll keep you updated."],
         ["How Do Families Know a Credential Is Real?", "They can check it on our verify page, using the details on the certificate."],
-        ["Is There a Safeguarding Requirement?", "Yes. Safeguarding is part of the Rookie level, and working with under-18s needs the background checks the law requires where you work."],
+        ["Is There a Safeguarding Requirement?", "Yes. Safeguarding is part of the Associate level, and working with under-18s needs the background checks the law requires where you work."],
       ] },
       { k: "cta", title: "Learn the Method We Use Every Day", button: { label: "Start Learning", href: "/academy/register" }, secondary: { label: "Already Have a Credential? Check One", href: "/verify" } },
     ],
