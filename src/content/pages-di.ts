@@ -818,7 +818,7 @@ export const DI_PAGES: Page[] = [
         "eyebrow": "Why Families Trust Us",
         "title": "Why Families Trust Us",
         "items": [
-          "Working with students and families since 2006.",
+          "Guiding education decisions since 2005.",
           "We take no commissions or referral fees from universities. We work for your child.",
           "Fees set out in a Proposal & Invoice before anything starts."
         ]
