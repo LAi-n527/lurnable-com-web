@@ -47,7 +47,7 @@ export const WHO_PAGES: Page[] = [
         { title: "Safeguarding First", text: "Trained advisors, safe online sessions and a clear way to raise any concern.", icon: "shield", href: "/safeguarding", link: "Our Safeguarding" },
       ] },
       { k: "bullets", eyebrow: "Proof", title: "Why Families Trust Us", tint: true, items: [
-        "Working with students and families since 2006.",
+        "Guiding education decisions since 2005.",
         "Talks at 50+ institutions to about 25,000 students and parents.",
         "Families join online from the UK, India, the UAE and beyond, with routes for each country's system.",
         "Our students have received offers from leading universities across the UK, Europe, India, Asia and Australasia.",
