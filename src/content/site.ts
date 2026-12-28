@@ -48,7 +48,7 @@ export const WHO: { icon: IconName; tone: Tone; title: string; body: string; mor
   { icon: "student", tone: "lime", title: "Students", body: "Free Tools for Every Big Decision, on lurnable.app", more: "For Students", href: "/students" },
   { icon: "school", tone: "gold", title: "Schools & Colleges", body: "Guidance Every Student Uses, on lurnable.ai", more: "For Schools", href: "/schools-colleges" },
   { icon: "university", tone: "coral", title: "Universities", body: "Reach Students Who Have Chosen with Care", more: "For Universities", href: "/universities" },
-  { icon: "advisor", tone: "indigo", title: "Advisors", body: "Train in Our Method with the Lurnable Academy", more: "For Advisors", href: "/ladi" },
+  { icon: "advisor", tone: "indigo", title: "Advisors", body: "Train in Our Method with the Lurnable Decisions Academy", more: "For Advisors", href: "/ladi" },
   { icon: "building", tone: "gold", title: "Governments & Investors", body: "Education Strategy, Market Entry & Acquisitions Since 2005", more: "Work with Us", href: "/governments-investors" },
 ];
 

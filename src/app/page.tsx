@@ -89,7 +89,7 @@ export default function Home() {
               <Eyebrow dark>Our Technology</Eyebrow>
               <h2>Decision Intelligence, Built In-House</h2>
               <p className="lede">Most guidance stops at a test result. Ours keeps going: every activity, project and session becomes evidence, and each student sees their strongest options with the reasons for and against. Their advisor approves every step.</p>
-              <div className="btns" style={{ gap: 8 }}>{["PRISM™", "Career Decision Fit™", "LIRA™", "DECIDE™", "3-P"].map((c) => <Chip key={c} tone="dark">{c}</Chip>)}</div>
+              <div className="btns" style={{ gap: 8 }}>{["PRISM™", "Career Decision Fit™", "LIRA™", "DECIDE™", "4-P"].map((c) => <Chip key={c} tone="dark">{c}</Chip>)}</div>
               <Link href="/technology" className="more" style={{ color: "var(--lime)" }}>How Our Technology Works →</Link>
             </div>
             <div className="stats">
