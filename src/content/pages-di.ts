@@ -211,7 +211,7 @@ export const DI_PAGES: Page[] = [
     "hero": {
       "eyebrow": "Decision Intelligence · Education & Careers",
       "title": "The World Changed the Nature of Decisions. We Built the Discipline to Answer It.",
-      "lead": "Decision intelligence for education and careers is a structured, evidence-based way of making big choices: understanding the person first, then weighing real options against real evidence, one step at a time. Lurnable has built and used it with students and families since 2006.",
+      "lead": "Decision intelligence for education and careers is a structured, evidence-based way of making big choices: understanding the person first, then weighing real options against real evidence, one step at a time. Lurnable has been guiding education and career decisions since 2005.",
       "buttons": [
         {
           "label": "Book a Free Consultation",

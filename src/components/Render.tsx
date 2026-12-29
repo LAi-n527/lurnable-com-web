@@ -185,7 +185,7 @@ function BlockView({ b }: { b: Block }) {
               { href: "https://lurnable.ai", bg: "var(--gold-tint)", c: "var(--gold-ink)", name: "lurnable.ai", d: "Decision Intelligence for Schools & Colleges" },
               { href: "https://clued.media", bg: "#e4f5f3", c: "#0f8a82", img: "clued", h: 44, d: "Clear Stories About the Choices Young People Face" },
               { href: "https://linkuble.com", bg: "#fbeee6", c: "#b23f14", img: "linkuble", h: 30, d: "Scholarships & Funding You Can Actually Apply For" },
-              { href: "https://skilluble.com", bg: "var(--lime-tint)", c: "#161e3d", img: "skilluble", h: 36, d: "Learning Around School, at Home" },
+              { href: "https://skilluble.com", bg: "var(--lime-tint)", c: "#161e3d", img: "skilluble", h: 36, d: "The Digital Learning Parent, Years 7–11" },
             ].map((p) => (
               <a key={p.href} href={p.href} className="platform" style={{ background: p.bg }} {...ext(p.href)}>
                 <span className="ptop">
