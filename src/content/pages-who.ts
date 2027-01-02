@@ -68,7 +68,7 @@ export const WHO_PAGES: Page[] = [
   // Students
   {
     path: "students", crumb: "Students", metaTitle: "For Students: Work Out What's Next",
-    description: "Free tools for students from age 11: explore careers, check your chances, compare colleges and countries. Then get an advisor if you want one.",
+    description: "Free tools for students: explore careers, check your chances, compare colleges and countries. Then get an advisor if you want one.",
     hero: { eyebrow: "For Students", title: "Your Future, Worked Out One Step at a Time",
       lead: "You don't need a five-year plan. You need the next good step. Our free tools help you find it, and you can ask for an advisor whenever you want one.",
       buttons: [TOOLS] },
@@ -255,7 +255,7 @@ export const WHO_PAGES: Page[] = [
       ] },
       { k: "cards", eyebrow: "What Powers Lurnable", title: "What Powers Lurnable", style: "icon", tint: true, min: 260, button: { label: "See It on lurnable.ai", href: "https://lurnable.ai" }, items: [
         { title: "Lurnable Decision Intelligence (LDI)", text: "Our method for big education and career choices, covering PRISM™, Career Decision Fit™, LIRA™, DECIDE™ and 4-P.", icon: "eye" },
-        { title: "Atri", text: "Our AI coach. Atri drafts, nudges and explains; a person approves what matters.", icon: "ai" },
+        { title: "Atri", text: "Lurnable's AI Coach. Atri drafts, nudges and explains; a person approves what matters.", icon: "ai" },
         { title: "Lurnable Atlas", text: "The set of instruments a student completes, from interests and values to how they handle setbacks.", icon: "globe" },
         { title: "Our Own Data", text: "Careers, courses, routes and institutions, built and checked by our team since 2009.", icon: "notes" },
         { title: "lurnable.ai", text: "The engine behind everything: one platform built for schools, colleges, families and advisors.", icon: "screen" },

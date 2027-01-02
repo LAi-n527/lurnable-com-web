@@ -69,7 +69,7 @@ export const PAGES: Page[] = [
       { k: "cards", eyebrow: "Every Programme Includes", title: "The Same Care, Whichever You Choose", style: "icon", items: [
         { title: "An Experienced Advisor", text: "Regular Sessions, with Notes Shared After Each One", icon: "person" },
         { title: "The Lurnable Platform", text: "Activities, Projects & Progress in One Place", icon: "screen" },
-        { title: "Atri Between Sessions", text: "Our AI Coach Nudges & Explains; Your Advisor Approves", icon: "ai" },
+        { title: "Atri Between Sessions", text: "Lurnable's AI Coach Nudges & Explains; Your Advisor Approves", icon: "ai" },
         { title: "A Clear Proposal & Invoice", text: "Everything Set Out in Writing Before You Agree", icon: "notes" },
         { title: "Milestones You Can See", text: "Badges, Certificates & Interim Insight Reports", icon: "award" },
         { title: "Evidence Behind Every Choice", text: "Lurnable Decision Intelligence, in Plain Words", icon: "eye" },
@@ -129,7 +129,7 @@ export const PAGES: Page[] = [
       { k: "panel", eyebrow: "One Price", title: "£950 for the Full Programme",
         text: "It covers everything above, with your advisor throughout. After the free consultation you receive a Proposal & Invoice that sets out exactly what’s included.", button: BOOK },
       { k: "faq", title: "Questions Parents Ask", items: [
-        ["Who Runs the Programme?", "An experienced Lurnable advisor runs it. Atri, our AI coach, drafts and nudges between sessions; the advisor approves everything before you see it."],
+        ["Who Runs the Programme?", "An experienced Lurnable advisor runs it. Atri, Lurnable's AI Coach, drafts and nudges between sessions; the advisor approves everything before you see it."],
         ["How Much Time Does It Take Each Week?", "One 45-minute session with your advisor each week, plus one to two hours of activities."],
         ["Can We Do It from Outside the UK?", "Yes. Sessions are online, and routes are adapted for the UK, India and the UAE."],
         ["What Happens After the Programme?", "You keep the report and plan. Students applying to university can continue into UEP."],
