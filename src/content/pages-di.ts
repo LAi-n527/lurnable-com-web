@@ -89,7 +89,7 @@ export const DI_PAGES: Page[] = [
           "label": "How We Use AI",
           "href": "/how-we-use-ai"
         },
-        "intro": "Revisit. Atri, our AI coach, drafts and nudges. An advisor or counsellor approves anything that reaches a student."
+        "intro": "Revisit. Atri, Lurnable's AI Coach, drafts and nudges. An advisor or counsellor approves anything that reaches a student."
       },
       {
         "k": "cards",
@@ -187,11 +187,11 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "How is it different from decision intelligence in business?",
-            "In business, decision intelligence usually means data and analytics for company decisions. Lurnable's use is personal and educational: helping young people, from age 11, make choices about their own education and career."
+            "In business, decision intelligence usually means data and analytics for company decisions. Lurnable's use is personal and educational: helping young people make choices about their own education and career."
           ],
           [
             "Who is it for?",
-            "Young people from age 11, through school, college and university, their parents, and the schools, colleges and universities that support them."
+            "Young people through school, college and university, their parents, and the schools, colleges and universities that support them."
           ],
           [
             "Does Lurnable publish how its frameworks score?",
@@ -602,7 +602,7 @@ export const DI_PAGES: Page[] = [
     "path": "decision-intelligence/for-students",
     "crumb": "For Students",
     "metaTitle": "Decision Intelligence for Students: Find Your Direction",
-    "description": "Not sure what to study or which career fits? Decision intelligence gives students from age 11 a calm, step-by-step way to work it out with evidence.",
+    "description": "Not sure what to study or which career fits? Decision intelligence gives students a calm, step-by-step way to work it out with evidence.",
     "blocks": [
       {
         "k": "cards",
@@ -728,7 +728,7 @@ export const DI_PAGES: Page[] = [
           ],
           [
             "Does AI make the decisions?",
-            "No. Atri, our AI coach, helps you explore and reflect. Your advisor checks anything it suggests about your choices."
+            "No. Atri, Lurnable's AI Coach, helps you explore and reflect. Your advisor checks anything it suggests about your choices."
           ],
           [
             "Can I change my mind later?",
@@ -746,7 +746,7 @@ export const DI_PAGES: Page[] = [
       }
     ],
     "hero": {
-      "eyebrow": "For Students · From Age 11",
+      "eyebrow": "For Students",
       "title": "You're Not Confused. You're Overwhelmed. There's a Difference.",
       "lead": "Decision intelligence for students is a calm, step-by-step way for a young person to make their own big choices, with evidence and someone to think them through with. Confusion means you don't have enough information; overwhelm means you have too much and no way to sort it. This gives you the way.",
       "buttons": [

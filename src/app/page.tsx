@@ -72,7 +72,7 @@ export default function Home() {
             <Showcase eyebrow="For Students" title="Every Big Decision, Read From What They Do" screen="decide" alt="A student’s Decisions page in Lurnable"
               body="Lurnable starts the big decision of each stage for them, then shows where they’re leaning as they explore, with the school deadline in view."
               ticks={["Where They’re Leaning, Across Every Route", "Deadlines From School, Always in View", "Nothing Here Decides for Them"]} />
-            <Showcase flip eyebrow="Atri, Our AI Coach" title="Atri Asks Questions, & Never Writes for Them" screen="atri" alt="Atri asking a question on a student’s personal statement"
+            <Showcase flip eyebrow="Atri, Lurnable's AI Coach" title="Atri Asks Questions, & Never Writes for Them" screen="atri" alt="Atri asking a question on a student’s personal statement"
               body="On a personal statement, Atri asks the question that makes a student think harder. A teacher or advisor approves every question first."
               ticks={["Every Atri Question Approved by a Teacher or Advisor", "The Student Is the Only Person Who Writes", "Every Version Kept, So Progress Shows"]}
               link={{ label: "Meet Atri", href: "/technology" }} />
@@ -111,7 +111,7 @@ export default function Home() {
             <div className="stack" style={{ gap: 16 }}>
               <Eyebrow>Meet Atri</Eyebrow>
               <h2>Your Guide to Better Decisions</h2>
-              <p className="lede">Atri, our AI coach, helps students slow down, ask better questions, compare options and take the next step with confidence. Atri doesn’t decide for them; Atri helps them think until they can.</p>
+              <p className="lede">Atri, Lurnable's AI Coach, helps students slow down, ask better questions, compare options and take the next step with confidence. Atri doesn’t decide for them; Atri helps them think until they can.</p>
               <div className="btns" style={{ gap: 8 }}><Chip tone="indigo">Asks Better Questions</Chip><Chip tone="gold">Explains the Evidence</Chip><Chip tone="lime">Advisor Approved</Chip></div>
               <Link href="/technology" className="more">Meet Atri →</Link>
             </div>

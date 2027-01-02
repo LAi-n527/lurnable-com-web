@@ -211,7 +211,7 @@ function BlockView({ b }: { b: Block }) {
             <div className="stack" style={{ gap: 16 }}>
               <Eyebrow>Meet Atri</Eyebrow>
               <h2>Your Guide to Better Decisions</h2>
-              <p className="lede">Atri, our AI coach, helps students slow down, ask better questions, compare options and take the next step with confidence. Atri doesn’t decide for them; Atri helps them think until they can.</p>
+              <p className="lede">Atri, Lurnable's AI Coach, helps students slow down, ask better questions, compare options and take the next step with confidence. Atri doesn’t decide for them; Atri helps them think until they can.</p>
               <div className="btns" style={{ gap: 8 }}><Chip tone="indigo">Asks Better Questions</Chip><Chip tone="gold">Explains the Evidence</Chip><Chip tone="lime">Advisor Approved</Chip></div>
             </div>
           </div>
